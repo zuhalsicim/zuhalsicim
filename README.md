@@ -50,6 +50,10 @@
   Fixed a long-standing `odeint` crash when `t` is empty and `full_output=True`.
 - [tum-pbs/PhiFlow#219](https://github.com/tum-pbs/PhiFlow/pull/219)<br>
   Fixed an RK4 stage-4 bug in `fluid.incompressible_rk4` that dropped 4th-order temporal convergence to 3rd order.
+- [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110)<br>
+  Prevented power-series cancellation blowup in `jv_jax` and `jv_series_q` at large arguments for plasma ray-tracing Bessel evaluations.
+- [inducer/pyopencl#947](https://github.com/inducer/pyopencl/pull/947)<br>
+  Added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers to avoid substring collisions on extension names.
 - [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691)<br>
   Filtered legacy reference rows that leaked into solver variability checks.
 - [ClickHouse/mcp-clickhouse#275](https://github.com/ClickHouse/mcp-clickhouse/pull/275)<br>
@@ -69,20 +73,25 @@
 </table>
 
 <details>
-<summary><b>Open upstream PRs in review (25) &amp; full project index</b></summary>
+<summary><b>Open upstream PRs in review (31) &amp; full project index</b></summary>
 
 #### Open upstream PRs
 - [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485), [#2504](https://github.com/NVIDIA/warp/pull/2504) & [#2527](https://github.com/NVIDIA/warp/pull/2527): CUDA graph-capturable fixed-step iterative refinement in `KrylovSolve`, direct `u`-suffixed `wp::uint32` literal codegen, and CUDA APIC capture recording for `Mesh.refit()` / `Mesh.points` / `Mesh.velocities`
+- [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265): fix `jax.scipy.special.sph_harm_y` cancellation and pole gradients
 - [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811): snap `ClipStepSizeController` steps ending within a few ULP of `step_ts` or `prevbefore(jump_ts)` onto the target to prevent sliver steps
+- [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750): run `InverseCancellation` in level 2 and 3 optimization loops so newly adjacent multi-qubit inverse pairs cancel
 - [tum-pbs/PhiFlow#222](https://github.com/tum-pbs/PhiFlow/pull/222) & [#223](https://github.com/tum-pbs/PhiFlow/pull/223): physical grid spacing `field.dx` in `diffuse.fourier`, and fixing order-6 implicit finite differences (`laplace` and `spatial_gradient`)
 - [tum-pbs/AeroTransformer#1](https://github.com/tum-pbs/AeroTransformer/pull/1): fix ADflow `min_totalRes` column index, `cal_loss` channel-axis slicing, and missing `folder` prefix in `surface_output=False` paths
-- [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110): avoid power-series cancellation blowup in `jv_jax` and `jv_series_q` at large arguments
+- [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247): map Mercator true-scale latitude kwargs for Cartopy projections
+- [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065): generalize `Differentiable*.div` and `div_const` in `Analysis/Calculus`
 - [instadeepai/winnow#318](https://github.com/instadeepai/winnow/pull/318): verify precursor m/z agreement after joining mzTab PSMs to spectra so regenerated or reordered MGF files cannot silently corrupt scores
+- [juannat7/tipbox#26](https://github.com/juannat7/tipbox/pull/26) & [kausable/CausalDynamics#7](https://github.com/kausable/CausalDynamics/pull/7): Ritchie 2023 3-bus power-grid rate-induced tipping model and `solve_random_systems` model-selection fix
 - [mistralai/mistral-common#529](https://github.com/mistralai/mistral-common/pull/529): preserve source soundfile encoding subtype on `Audio` and OpenAI audio converters so `PCM_24` WAVs are not silently truncated to `PCM_16`
+- [bmw-software-engineering/trlc#322](https://github.com/bmw-software-engineering/trlc/pull/322): add `non_optional_recursion` linter check
 - [tutao/oxmsg#11](https://github.com/tutao/oxmsg/pull/11): add `.createdOn()` and `.modifiedOn()` setters on `Email` and omit `PR_CLIENT_SUBMIT_TIME` on `MSGFLAG_UNSENT` drafts
 - [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83): harden archive extraction against leaf-symlink overwrites and entry-order symlink escape chains (approved)
 - [daisytuner/docc#1314](https://github.com/daisytuner/docc/pull/1314): pass DOCC compiler plugin options with `--pass-plugin-arg` on LLVM 24+
-- [ggml-org/llama.cpp#33624](https://github.com/ggml-org/llama.cpp/pull/33624): circular `GGML_OP_PAD` `wrap_around` non-negative modulo index fix across CUDA, CPU, Vulkan, Metal and WebGPU
+- [ggml-org/llama.cpp#33624](https://github.com/ggml-org/llama.cpp/pull/33624): circular `GGML_OP_PAD` `wrap_around` non-negative modulo index fix across CUDA, CPU, Vulkan, Metal and WebGPU (Vulkan approved)
 - [huggingface/transformers#51462](https://github.com/huggingface/transformers/pull/51462): bit-exact MXFP4 GGUF block dequantizer so `MXFP4_MOE` files load in Transformers
 - [vllm-project/vllm#70680](https://github.com/vllm-project/vllm/pull/70680): compute fused-collective speedups against the fastest measured baseline
 - [PrimeIntellect-ai/verifiers#3331](https://github.com/PrimeIntellect-ai/verifiers/pull/3331): validate `routed_experts` shape and router bounds atomically before mutating `trace.nodes`
