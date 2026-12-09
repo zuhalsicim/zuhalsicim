@@ -17,58 +17,75 @@
   <a href="https://www.linkedin.com/in/zuhal-sicim-70908b167"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/linkedin-light.svg"><img alt="LinkedIn" src="./assets/links/linkedin-light.svg" height="25"></picture></a>
   <a href="https://orcid.org/0009-0008-0228-3282"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/orcid-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/orcid-light.svg"><img alt="ORCID" src="./assets/links/orcid-light.svg" height="25"></picture></a>
   <a href="https://pypi.org/user/zuhalsicim/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/pypi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/pypi-light.svg"><img alt="PyPI" src="./assets/links/pypi-light.svg" height="25"></picture></a>
-  <a href="https://github.com/marketplace/actions/release-gate-for-model-evals"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/marketplace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/marketplace-light.svg"><img alt="GitHub Action" src="./assets/links/marketplace-light.svg" height="25"></picture></a>
+  <a href="https://github.com/marketplace/actions/sciml-precision-audit-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/marketplace-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/links/marketplace-light.svg"><img alt="GitHub Marketplace" src="./assets/links/marketplace-light.svg" height="25"></picture></a>
 </p>
 
 > I am a computer scientist and software engineer in Germany. I like problems with elegant solutions, and I have always liked physics, science, and formal reasoning. I want my work to actually matter for people. When I am not working, I spend time with cinema, art, and good deduction puzzles. I care a lot about working with kind, thoughtful people who respect good ideas and take the work seriously.
 
 <table>
 <tr>
-<td valign="top" width="55%">
+<td valign="top" width="56%">
 
-#### Selected work
+#### AI for Science & Numerical Reliability
 
-- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** ([DOI](https://doi.org/10.5281/zenodo.24893080)) · **[live browser wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)** · **[trained model](https://huggingface.co/ZuhalSicim/tunnel-taught-lfm3-designer)** · **[try the designer](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-designer-demo)** · **[open leaderboard](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-board)**<br>
-  A GPU wind tunnel (lattice Boltzmann on NVIDIA Warp and WebGPU, compared with the Schaefer and Turek benchmark) that grades AI models on a drag design exam. I trained LFM3-1.7B with SFT and GRPO on the simulated drag alone: median drag 1.103 over 10 attempts, the lowest of 32 AI designers on the board (best frontier model 1.105, bare cargo 1.509), for USD 5.82 of paid compute.
+- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** ([DOI](https://doi.org/10.5281/zenodo.24893080)) · **[WebGPU wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)**<br>
+  Built a 2D lattice-Boltzmann fluid solver on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek cylinder benchmark, to score aerodynamic shape generation and measure sub-cell grid discretization effects.
+- **[mixed-precision-stencils](https://github.com/zuhalsicim/mixed-precision-stencils)** ([DOI](https://doi.org/10.5281/zenodo.24948705)) · **[warp-mixed-precision](https://github.com/zuhalsicim/warp-mixed-precision)**<br>
+  Isolated a floating-point failure mode in a climate stencil where float32 precision silently dropped most small state updates, and restored float64 accuracy with fixed-step iterative refinement in NVIDIA Warp Krylov solves.
+- **[cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate)** ([DOI](https://doi.org/10.5281/zenodo.24948715)) · **[inverse-uq-bench](https://github.com/zuhalsicim/inverse-uq-bench)**<br>
+  Built a neural thermal surrogate with a physics gate that catches quantized models breaking conservation laws after standard error metrics pass, alongside a C++20 2D FEM, Zernike wavefront, and conformal uncertainty bench.
+
+#### Formal-Grounding & Database Soundness
+
 - **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733980)) · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
-- **[mixed-precision-stencils](https://github.com/zuhalsicim/mixed-precision-stencils)** ([DOI](https://doi.org/10.5281/zenodo.24948705)) · **[warp-mixed-precision](https://github.com/zuhalsicim/warp-mixed-precision)**<br>
-  Isolated a floating-point failure mode in a diffusion stencil on a 288 K background where float32 precision silently dropped most small state updates, and implemented fixed-step iterative refinement for NVIDIA Warp Krylov solves.
-- **[cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate)** ([DOI](https://doi.org/10.5281/zenodo.24948715)) · **[sim-tools-mcp](https://github.com/zuhalsicim/sim-tools-mcp)**<br>
-  Built a neural thermal surrogate with a physics gate that catches quantized models failing physics checks after standard error metrics pass.
-- **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** ([DOI](https://doi.org/10.5281/zenodo.24948713)) · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** ([DOI](https://doi.org/10.5281/zenodo.24948707)) · **[live Space](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)**<br>
-  Built a JAX wave-optics simulator optimizing phase masks with exact gradients, and a sparse-angle 2D tomography lab showing a measurement-consistency gate catching defect erasure in a learned reconstructor.
-- **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)** ([DOI](https://doi.org/10.5281/zenodo.24948711)) · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
-  Machine-checked Lean 4 proofs and a SQLite schema gate for SQL three-valued logic rewrites and PostgreSQL row-level security isolation, alongside a B.Sc. thesis on clinical text-to-SQL over MIMIC-IV.
-- **[inverse-uq-bench](https://github.com/zuhalsicim/inverse-uq-bench)** · **[verified-bio-ledger](https://github.com/zuhalsicim/verified-bio-ledger)**<br>
-  C++20/OpenMP/nanobind 2D FEM + Zernike Levenberg-Marquardt wavefront solver with PINN/ONNX parity, Split Conformal UQ (recovering coarse-to-fine coverage from 8.3% to 96.7%), GP Bayesian Optimization, CF-1.8 NetCDF4/Zarr/HDF5 archives, plus Kani Rust proofs, Z3 SMT verification, gRPC/Protobuf, Biopython, and DuckDB analytics.
+- **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** ([DOI](https://doi.org/10.5281/zenodo.24952532)) · **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)**<br>
+  Machine-checked SQL optimizer and LLM rewrite rules in Lean 4 under Kleene three-valued logic, paired with a schema-grounded rewrite validator.
+
+#### Computational Biology, Imaging & Security-by-Design
+
+- **[esm2-precision-audit](https://github.com/zuhalsicim/esm2-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952003)) · **[verified-bio-ledger](https://github.com/zuhalsicim/verified-bio-ledger)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
+  Audited Meta ESM-2 protein language models where mild perplexity drift hides contact-map collapse, paired Kani-verified Rust sequence checks with Z3 SMT partition proofs, and completed a B.Sc. thesis on clinical queries over MIMIC-IV.
+- **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** ([DOI](https://doi.org/10.5281/zenodo.24948713)) · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** ([DOI](https://doi.org/10.5281/zenodo.24948707)) · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)**<br>
+  Built a JAX wave-optics phase-mask solver, a sparse-angle 2D tomography lab with a measurement-consistency gate, and dual-layer PostgreSQL row-level security isolation with Keycloak JWKS rotation.
 
 </td>
-<td valign="top" width="45%">
+<td valign="top" width="44%">
 
-#### Merged upstream fixes
+#### Merged Upstream Fixes
 
 - [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906)<br>
-  Fixed a long-standing `odeint` crash when `t` is empty and `full_output=True`.
+  Fixed a long-standing `odeint` integrator crash when `t` is empty and `full_output=True`.
 - [tum-pbs/PhiFlow#219](https://github.com/tum-pbs/PhiFlow/pull/219)<br>
-  Fixed an RK4 stage-4 bug in `fluid.incompressible_rk4` that dropped 4th-order temporal convergence to 3rd order.
+  Fixed an RK4 stage-4 bug in `fluid.incompressible_rk4` to restore 4th-order temporal convergence.
 - [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110)<br>
-  Prevented power-series cancellation blowup in `jv_jax` and `jv_series_q` at large arguments for plasma ray-tracing Bessel evaluations.
+  Prevented Bessel power-series blowup in `jv_jax` and `jv_series_q` at large plasma ray-tracing arguments.
 - [inducer/pyopencl#947](https://github.com/inducer/pyopencl/pull/947)<br>
-  Added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers to avoid substring collisions on extension names.
+  Added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers to avoid substring collisions.
 - [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691)<br>
   Filtered legacy reference rows that leaked into solver variability checks.
 - [ClickHouse/mcp-clickhouse#275](https://github.com/ClickHouse/mcp-clickhouse/pull/275)<br>
   Added FastMCP Keycloak OAuth environment loading with regression tests.
-- [ggml-org/llama.cpp#33312](https://github.com/ggml-org/llama.cpp/pull/33312)<br>
-  Added a warning when the GGUF converter dequantizes per-channel FP8 weights.
 
-#### Interactive labs & writing
+#### Reusable Tools (PyPI & GitHub Marketplace)
 
-- [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Five Judge Bugs](https://zuhalsicimkaradavut.com/five-judge-bugs/)
-- [Tunnel-Taught official desk](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-desk) · [Scientia Finita WebGPU](https://scientia-finita.github.io) · [Cooling Surrogate](https://huggingface.co/spaces/ZuhalSicim/cooling-surrogate)
-- Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com)
-- Writing on [DEV.to](https://dev.to/zuhalsicim) · [Medium](https://medium.com/@sicimzuhal) · [Bluesky](https://bsky.app/profile/zuhalsicimkaradavut.com)
+**GitHub Marketplace Actions**
+- [SciML Precision Audit Gate](https://github.com/marketplace/actions/sciml-precision-audit-gate): Checks quantized scientific ML surrogates against physical invariants.
+- [SQL 3VL Rewrite Guard](https://github.com/marketplace/actions/sql-3vl-rewrite-guard): Guards SQL rewrites with Lean 4 three-valued logic proofs and schema checks.
+- [Float Underflow Audit Gate](https://github.com/marketplace/actions/float-underflow-audit-gate): Flags float32 rounding loss when small updates sit on a large background offset.
+- [Release Gate for Model Evals](https://github.com/marketplace/actions/release-gate-for-model-evals): Runs calibrated three-state release gates using exact paired sign tests.
+
+**PyPI Packages ([5 live](https://pypi.org/user/zuhalsicim/))**
+- [`sciml-precision-audit`](https://pypi.org/project/sciml-precision-audit/): Numerical invariant auditing, layer-group attribution, and selective fp32 guards.
+- [`sim-tools-mcp`](https://pypi.org/project/sim-tools-mcp/): Physics-gated MCP server for a thermal solver and surrogate ([MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=sim-tools-mcp)).
+- [`how-many-questions`](https://pypi.org/project/how-many-questions/): Exact sign-test sample-size and power calculator for paired evaluations.
+- [`table-aware-chunking`](https://pypi.org/project/table-aware-chunking/): Structure-preserving document chunker that keeps tables whole in retrieval pipelines.
+- [`resumable-eval`](https://pypi.org/project/resumable-eval/): Fault-tolerant Temporal evaluation workflow with retries, fallback routing, and strict budgets.
+
+#### Interactive Labs & Writing
+
+- [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)
+- Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com) · [DEV.to](https://dev.to/zuhalsicim) · [Medium](https://medium.com/@sicimzuhal)
 
 </td>
 </tr>
@@ -76,7 +93,7 @@
 
 ### Technical Stack & Proofs
 
-Interactive index with 64 technologies and 113 direct proof links (merged PRs, Zenodo DOIs, live simulators, and production systems): **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
+Interactive index linking every technical skill directly to merged PRs, Zenodo DOIs, live simulators, and production systems: **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
 
 <p>
   <b>Languages:</b><br>
@@ -154,13 +171,14 @@ Interactive index with 64 technologies and 113 direct proof links (merged PRs, Z
 </p>
 
 <details>
-<summary><b>Open upstream PRs in review (31) &amp; full project index</b></summary>
+<summary><b>Open upstream PRs in review (33) &amp; full repository archive</b></summary>
 
 #### Open upstream PRs
+- [python/cpython#163371](https://github.com/python/cpython/pull/163371): prevent `OverflowError` on far-from-data inputs in `statistics.kde` `logistic` and `sigmoid` kernels and eliminate left-tail catastrophic cancellation in the `logistic` CDF
 - [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485), [#2504](https://github.com/NVIDIA/warp/pull/2504) & [#2527](https://github.com/NVIDIA/warp/pull/2527): CUDA graph-capturable fixed-step iterative refinement in `KrylovSolve`, direct `u`-suffixed `wp::uint32` literal codegen, and CUDA APIC capture recording for `Mesh.refit()` / `Mesh.points` / `Mesh.velocities`
 - [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265): fix `jax.scipy.special.sph_harm_y` cancellation and pole gradients
 - [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811): snap `ClipStepSizeController` steps ending within a few ULP of `step_ts` or `prevbefore(jump_ts)` onto the target to prevent sliver steps
-- [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750): run `InverseCancellation` in level 2 and 3 optimization loops so newly adjacent multi-qubit inverse pairs cancel
+- [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753): run `InverseCancellation` in level 2 and 3 optimization loops and before `generate_unroll_3q` in `DefaultInitPassManager`
 - [tum-pbs/PhiFlow#222](https://github.com/tum-pbs/PhiFlow/pull/222) & [#223](https://github.com/tum-pbs/PhiFlow/pull/223): physical grid spacing `field.dx` in `diffuse.fourier`, and fixing order-6 implicit finite differences (`laplace` and `spatial_gradient`)
 - [tum-pbs/AeroTransformer#1](https://github.com/tum-pbs/AeroTransformer/pull/1): fix ADflow `min_totalRes` column index, `cal_loss` channel-axis slicing, and missing `folder` prefix in `surface_output=False` paths
 - [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247): map Mercator true-scale latitude kwargs for Cartopy projections
@@ -181,10 +199,11 @@ Interactive index with 64 technologies and 113 direct proof links (merged PRs, Z
 - [langfuse/langfuse-python#2175](https://github.com/langfuse/langfuse-python/pull/2175) & [#2176](https://github.com/langfuse/langfuse-python/pull/2176): child span exception handling and deterministic metric ordering in `ExperimentResult.format()`
 - [restatedev/sdk-python#327](https://github.com/restatedev/sdk-python/pull/327), [prefix-dev/parselmouth#105](https://github.com/prefix-dev/parselmouth/pull/105), [unikraft/kraftkit#2993](https://github.com/unikraft/kraftkit/pull/2993)
 
-#### More repositories
-- **GPU & systems:** [spec-decode-under-load](https://github.com/zuhalsicim/spec-decode-under-load) (A100 vLLM speculative-decoding study, [write-up](https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100)), [int4-gemv-cuda](https://github.com/zuhalsicim/int4-gemv-cuda) (custom CUDA 4-bit GEMV kernel on Blackwell and T4), [gpu-fleet-scheduling](https://github.com/zuhalsicim/gpu-fleet-scheduling) (Alibaba GPU trace replay and speed calibration), [GPU Inference Lab](https://huggingface.co/spaces/ZuhalSicim/gpu-inference-lab)
-- **Evaluation, retrieval & agents:** [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression) ([DOI](https://doi.org/10.5281/zenodo.24711638), [explorer](https://huggingface.co/spaces/ZuhalSicim/sql-under-compression-explorer)), [release-gate](https://github.com/zuhalsicim/release-gate) (`zuhalsicim/release-gate@v1`, [app](https://huggingface.co/spaces/ZuhalSicim/release-gate)), [how-many-questions](https://github.com/zuhalsicim/how-many-questions) ([DOI](https://doi.org/10.5281/zenodo.24711636), [write-up](https://huggingface.co/blog/ZuhalSicim/4-bit-loss-200-questions-could-not-see)), [table-aware-chunking](https://github.com/zuhalsicim/table-aware-chunking), [resumable-eval](https://github.com/zuhalsicim/resumable-eval), [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice), [masking-roundtrip](https://github.com/zuhalsicim/masking-roundtrip), [mailbox-env](https://github.com/zuhalsicim/mailbox-env)
-- **Physics & quantum:** [quantum-vs-classical](https://github.com/zuhalsicim/quantum-vs-classical), [cancel-before-synthesis](https://github.com/zuhalsicim/cancel-before-synthesis), [battery-fade-explorer](https://github.com/zuhalsicim/battery-fade-explorer)
+#### Additional merged PR & repository archive
+- **Merged:** [ggml-org/llama.cpp#33312](https://github.com/ggml-org/llama.cpp/pull/33312) (GGUF converter warning on per-channel FP8 dequantization)
+- **Scientific computing & imaging:** [geo-med-vision](https://github.com/zuhalsicim/geo-med-vision), [dist-sciml-lab](https://github.com/zuhalsicim/dist-sciml-lab), [dynamics-release-gate](https://github.com/zuhalsicim/dynamics-release-gate), [quantum-vs-classical](https://github.com/zuhalsicim/quantum-vs-classical), [cancel-before-synthesis](https://github.com/zuhalsicim/cancel-before-synthesis), [battery-fade-explorer](https://github.com/zuhalsicim/battery-fade-explorer)
+- **Evaluation, retrieval & workflows:** [sql-under-compression](https://github.com/zuhalsicim/sql-under-compression) ([DOI](https://doi.org/10.5281/zenodo.24711638)), [release-gate](https://github.com/zuhalsicim/release-gate), [masking-roundtrip](https://github.com/zuhalsicim/masking-roundtrip), [retrieval-model-choice](https://github.com/zuhalsicim/retrieval-model-choice), [mailbox-env](https://github.com/zuhalsicim/mailbox-env)
+- **Earlier GPU & systems studies:** [spec-decode-under-load](https://github.com/zuhalsicim/spec-decode-under-load), [int4-gemv-cuda](https://github.com/zuhalsicim/int4-gemv-cuda), [gpu-fleet-scheduling](https://github.com/zuhalsicim/gpu-fleet-scheduling)
 
 </details>
 
