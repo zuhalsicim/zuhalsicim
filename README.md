@@ -63,7 +63,7 @@
 
 #### Interactive labs & writing
 
-- [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Five Judge Bugs](https://zuhalsicimkaradavut.com/five-judge-bugs/)
+- [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Five Judge Bugs](https://zuhalsicimkaradavut.com/five-judge-bugs/)
 - [Tunnel-Taught official desk](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught-desk) · [Scientia Finita WebGPU](https://scientia-finita.github.io) · [Cooling Surrogate](https://huggingface.co/spaces/ZuhalSicim/cooling-surrogate)
 - Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com)
 - Writing on [DEV.to](https://dev.to/zuhalsicim) · [Medium](https://medium.com/@sicimzuhal) · [Bluesky](https://bsky.app/profile/zuhalsicimkaradavut.com)
@@ -71,6 +71,73 @@
 </td>
 </tr>
 </table>
+
+### Technical Stack & Proofs
+
+Interactive index with 51 technologies and 110 direct proof links (merged PRs, Zenodo DOIs, live simulators, and production systems): **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
+
+<p>
+  <b>Languages:</b><br>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="C/C++" src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Lean 4" src="https://img.shields.io/badge/Lean%204-4F46E5?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="CUDA" src="https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Java" src="https://img.shields.io/badge/Java-EA580C?style=flat&logo=openjdk&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Linux / Bash" src="https://img.shields.io/badge/Linux%20%2F%20Bash-475569?style=flat&logo=linux&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-D97706?style=flat&logoColor=white"></a>
+</p>
+
+<p>
+  <b>AI for Science, Simulation &amp; Computational Biology:</b><br>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="SciPy" src="https://img.shields.io/badge/SciPy-0C55A5?style=flat&logo=scipy&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="JAX" src="https://img.shields.io/badge/JAX-5E97F6?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="NVIDIA Warp" src="https://img.shields.io/badge/NVIDIA%20Warp-76B900?style=flat&logo=nvidia&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="WebGPU" src="https://img.shields.io/badge/WebGPU-005A9C?style=flat&logo=webgpu&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenCL" src="https://img.shields.io/badge/OpenCL-005A9C?style=flat&logo=opencl&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Qiskit" src="https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="PennyLane" src="https://img.shields.io/badge/PennyLane-6929C4?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="MIMIC-IV Clinical" src="https://img.shields.io/badge/MIMIC--IV%20Clinical-0891B2?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="LaTeX / Zenodo" src="https://img.shields.io/badge/LaTeX%20%2F%20Zenodo-008080?style=flat&logo=latex&logoColor=white"></a>
+</p>
+
+<p>
+  <b>Databases, Formal Grounding &amp; Backend:</b><br>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="PostgreSQL + RLS" src="https://img.shields.io/badge/PostgreSQL%20%2B%20RLS-336791?style=flat&logo=postgresql&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenSearch" src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-0F766E?style=flat&logoColor=white"></a>
+</p>
+
+<p>
+  <b>Cloud, Containers, Security &amp; Web:</b><br>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenShift" src="https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Helm" src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Temporal" src="https://img.shields.io/badge/Temporal-6366F1?style=flat&logo=temporal&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Keycloak / OIDC" src="https://img.shields.io/badge/Keycloak%20%2F%20OIDC-B91C1C?style=flat&logo=keycloak&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="React 19" src="https://img.shields.io/badge/React%2019-087EA4?style=flat&logo=react&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white"></a>
+</p>
 
 <details>
 <summary><b>Open upstream PRs in review (31) &amp; full project index</b></summary>
