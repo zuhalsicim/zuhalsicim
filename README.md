@@ -74,7 +74,7 @@
 
 ### Technical Stack & Proofs
 
-Interactive index with 51 technologies and 110 direct proof links (merged PRs, Zenodo DOIs, live simulators, and production systems): **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
+Interactive index with 55 technologies and 110 direct proof links (merged PRs, Zenodo DOIs, live simulators, and production systems): **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
 
 <p>
   <b>Languages:</b><br>
@@ -101,6 +101,8 @@ Interactive index with 51 technologies and 110 direct proof links (merged PRs, Z
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="WebGPU" src="https://img.shields.io/badge/WebGPU-005A9C?style=flat&logo=webgpu&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenCL" src="https://img.shields.io/badge/OpenCL-005A9C?style=flat&logo=opencl&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Signal Processing / FFT" src="https://img.shields.io/badge/Signal%20Processing%20%2F%20FFT-0284C7?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="RL / GRPO" src="https://img.shields.io/badge/RL%20%2F%20GRPO-16A34A?style=flat&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Qiskit" src="https://img.shields.io/badge/Qiskit-6929C4?style=flat&logo=qiskit&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="PennyLane" src="https://img.shields.io/badge/PennyLane-6929C4?style=flat&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="MIMIC-IV Clinical" src="https://img.shields.io/badge/MIMIC--IV%20Clinical-0891B2?style=flat&logoColor=white"></a>
@@ -119,6 +121,7 @@ Interactive index with 51 technologies and 110 direct proof links (merged PRs, Z
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Data Pipelines / ETL" src="https://img.shields.io/badge/Data%20Pipelines%20%2F%20ETL-0891B2?style=flat&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-0F766E?style=flat&logoColor=white"></a>
 </p>
 
@@ -132,6 +135,7 @@ Interactive index with 51 technologies and 110 direct proof links (merged PRs, Z
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Temporal" src="https://img.shields.io/badge/Temporal-6366F1?style=flat&logo=temporal&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Keycloak / OIDC" src="https://img.shields.io/badge/Keycloak%20%2F%20OIDC-B91C1C?style=flat&logo=keycloak&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Static Analysis / AST" src="https://img.shields.io/badge/Static%20Analysis%20%2F%20AST-7C3AED?style=flat&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="React 19" src="https://img.shields.io/badge/React%2019-087EA4?style=flat&logo=react&logoColor=white"></a>
