@@ -32,44 +32,49 @@
   Built a 2D lattice-Boltzmann fluid solver on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek cylinder benchmark, to score aerodynamic shape generation and measure sub-cell grid discretization effects.
 - **[mixed-precision-stencils](https://github.com/zuhalsicim/mixed-precision-stencils)** ([DOI](https://doi.org/10.5281/zenodo.24948705)) · **[warp-mixed-precision](https://github.com/zuhalsicim/warp-mixed-precision)**<br>
   Isolated a floating-point failure mode in a climate stencil where float32 precision silently dropped most small state updates, and restored float64 accuracy with fixed-step iterative refinement in NVIDIA Warp Krylov solves.
-- **[cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate)** ([DOI](https://doi.org/10.5281/zenodo.24948715)) · **[inverse-uq-bench](https://github.com/zuhalsicim/inverse-uq-bench)**<br>
-  Built a neural thermal surrogate with a physics gate that catches quantized models breaking conservation laws after standard error metrics pass, alongside a C++20 2D FEM, Zernike wavefront, and conformal uncertainty bench.
+- **[cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate)** ([DOI](https://doi.org/10.5281/zenodo.24948715)) · **[dynamics-release-gate](https://github.com/zuhalsicim/dynamics-release-gate)** (v1.1.0) · **[inverse-uq-bench](https://github.com/zuhalsicim/inverse-uq-bench)**<br>
+  Built a neural thermal surrogate with a physics gate that catches quantized models breaking conservation laws after standard error metrics pass, a symplectic vs RK4 energy-drift diagnostic and browser power-grid simulator, and a C++20 2D FEM, Zernike wavefront, and conformal uncertainty bench.
+- **[sciml-precision-audit](https://github.com/zuhalsicim/sciml-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952426)) · **[5-domain preprint](https://doi.org/10.5281/zenodo.24952062)**<br>
+  PyTorch numerical invariant auditing, layer-group quantization attribution, and selective fp32 guards across five scientific ML domains.
 
 #### Formal-Grounding & Database Soundness
 
-- **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733980)) · **[GitHub org](https://github.com/Scientia-finita)**<br>
+- **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733979)) · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
 - **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** ([DOI](https://doi.org/10.5281/zenodo.24952532)) · **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)** · **[dist-sciml-lab](https://github.com/zuhalsicim/dist-sciml-lab)**<br>
   Machine-checked SQL rewrite rules in Lean 4 under Kleene three-valued logic with a schema-grounded validator, alongside 2-rank PyTorch DDP, 4-device JAX SPMD sharding, Dask, MLflow, a race-checked Go worker pool, and validated Terraform IaC.
 
 #### Computational Biology, Imaging & Security-by-Design
 
-- **[mol-equivariant-pipeline](https://github.com/zuhalsicim/mol-equivariant-pipeline)** · **[esm2-precision-audit](https://github.com/zuhalsicim/esm2-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952003)) · **[verified-bio-ledger](https://github.com/zuhalsicim/verified-bio-ledger)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
-  72 RDKit 3D conformers with an E(3)-equivariant GNN and AnnData/Snakemake single-cell QC, Meta ESM-2 precision audit, Kani-verified Rust + Z3 SMT + Biopython/gRPC/Parquet/DuckDB pipeline, and a B.Sc. thesis on clinical queries over MIMIC-IV.
-- **[geo-med-vision](https://github.com/zuhalsicim/geo-med-vision)** · **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** ([DOI](https://doi.org/10.5281/zenodo.24948713)) · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** ([DOI](https://doi.org/10.5281/zenodo.24948707)) · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)**<br>
-  Bit-exact DICOM/NIfTI/SimpleITK 3D registration, OpenCV calibration, sparse LM bundle adjustment, and ICP; JAX wave-optics and sparse-angle tomography; dual-layer PostgreSQL row-level security isolation with Keycloak JWKS rotation.
+- **[mol-equivariant-pipeline](https://github.com/zuhalsicim/mol-equivariant-pipeline)** · **[esm2-precision-audit](https://github.com/zuhalsicim/esm2-precision-audit)** (v1.1.0, [DOI](https://doi.org/10.5281/zenodo.24952003)) · **[verified-bio-ledger](https://github.com/zuhalsicim/verified-bio-ledger)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
+  72 RDKit 3D conformers with an E(3)-equivariant GNN and AnnData/Snakemake single-cell QC, Meta ESM-2 precision audit with a protein geometry audit gate, Kani-verified Rust + Z3 SMT + Biopython/gRPC/Parquet/DuckDB pipeline, and a B.Sc. thesis on clinical queries over MIMIC-IV.
+- **[geo-med-vision](https://github.com/zuhalsicim/geo-med-vision)** · **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** ([DOI](https://doi.org/10.5281/zenodo.24948713)) · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** (v1.1.0, [DOI](https://doi.org/10.5281/zenodo.24948707)) · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** (v1.1.0)<br>
+  Bit-exact DICOM/NIfTI/SimpleITK 3D registration, OpenCV calibration, sparse LM bundle adjustment, and ICP; JAX wave-optics and sparse-angle tomography with a forward-model sinogram residual gate and thin-SVD null-space audit; dual-layer PostgreSQL row-level security isolation with a Postgres RLS migration guard and Keycloak JWKS rotation.
 
 </td>
 <td valign="top" width="44%">
 
-#### Merged Upstream Fixes
+#### Upstream Open Source (7 Merged, 2 Approved, 34 Open)
 
-- [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906)<br>
+- [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906) *(merged)*<br>
   Fixed a long-standing `odeint` integrator crash when `t` is empty and `full_output=True`.
-- [tum-pbs/PhiFlow#219](https://github.com/tum-pbs/PhiFlow/pull/219)<br>
+- [tum-pbs/PhiFlow#219](https://github.com/tum-pbs/PhiFlow/pull/219) *(merged)*<br>
   Fixed an RK4 stage-4 bug in `fluid.incompressible_rk4` to restore 4th-order temporal convergence.
-- [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110)<br>
+- [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110) *(merged)*<br>
   Prevented Bessel power-series blowup in `jv_jax` and `jv_series_q` at large plasma ray-tracing arguments.
-- [inducer/pyopencl#947](https://github.com/inducer/pyopencl/pull/947)<br>
+- [inducer/pyopencl#947](https://github.com/inducer/pyopencl/pull/947) *(merged)*<br>
   Added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers to avoid substring collisions.
-- [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691)<br>
+- [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691) *(merged)*<br>
   Filtered legacy reference rows that leaked into solver variability checks.
-- [ClickHouse/mcp-clickhouse#275](https://github.com/ClickHouse/mcp-clickhouse/pull/275)<br>
+- [ClickHouse/mcp-clickhouse#275](https://github.com/ClickHouse/mcp-clickhouse/pull/275) *(merged)*<br>
   Added FastMCP Keycloak OAuth environment loading with regression tests.
+- [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*<br>
+  Hardened archive extraction against leaf-symlink overwrites and entry-order symlink escape chains.
+- *Active in review:* [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065), [instadeepai/winnow#318](https://github.com/instadeepai/winnow/pull/318), [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247), and [bmw-software-engineering/trlc#322](https://github.com/bmw-software-engineering/trlc/pull/322).
 
-#### Reusable Tools (PyPI & GitHub Marketplace)
+#### Reusable Tools (PyPI, MCP Registry & GitHub Marketplace)
 
-**GitHub Marketplace Actions**
+**GitHub Marketplace Actions (4 live)**
 - [SciML Precision Audit Gate](https://github.com/marketplace/actions/sciml-precision-audit-gate): Checks quantized scientific ML surrogates against physical invariants.
 - [SQL 3VL Rewrite Guard](https://github.com/marketplace/actions/sql-3vl-rewrite-guard): Guards SQL rewrites with Lean 4 three-valued logic proofs and schema checks.
 - [Float Underflow Audit Gate](https://github.com/marketplace/actions/float-underflow-audit-gate): Flags float32 rounding loss when small updates sit on a large background offset.
@@ -179,7 +184,7 @@ Interactive index with 72 technologies linking every technical skill directly to
 </p>
 
 <details>
-<summary><b>Open upstream PRs in review (33) &amp; full repository archive</b></summary>
+<summary><b>Open upstream PRs in review (34 open, 2 approved) &amp; full repository archive</b></summary>
 
 #### Open upstream PRs
 - [python/cpython#163371](https://github.com/python/cpython/pull/163371): prevent `OverflowError` on far-from-data inputs in `statistics.kde` `logistic` and `sigmoid` kernels and eliminate left-tail catastrophic cancellation in the `logistic` CDF
@@ -205,7 +210,7 @@ Interactive index with 72 technologies linking every technical skill directly to
 - [supabase/mcp#676](https://github.com/supabase/mcp/pull/676): avoid double JSON-encoding `execute_sql` results in `mcp-server-supabase`
 - [PrunaAI/pruna#805](https://github.com/PrunaAI/pruna/pull/805) & [#807](https://github.com/PrunaAI/pruna/pull/807): `set_to_eval` on `llama.cpp` models and diffusers generator drift across A/A passes
 - [langfuse/langfuse-python#2175](https://github.com/langfuse/langfuse-python/pull/2175) & [#2176](https://github.com/langfuse/langfuse-python/pull/2176): child span exception handling and deterministic metric ordering in `ExperimentResult.format()`
-- [restatedev/sdk-python#327](https://github.com/restatedev/sdk-python/pull/327), [prefix-dev/parselmouth#105](https://github.com/prefix-dev/parselmouth/pull/105), [unikraft/kraftkit#2993](https://github.com/unikraft/kraftkit/pull/2993)
+- [restatedev/sdk-python#327](https://github.com/restatedev/sdk-python/pull/327), [prefix-dev/parselmouth#105](https://github.com/prefix-dev/parselmouth/pull/105), [unikraft/kraftkit#2993](https://github.com/unikraft/kraftkit/pull/2993), [punkpeye/awesome-mcp-servers#21572](https://github.com/punkpeye/awesome-mcp-servers/pull/21572)
 
 #### Additional merged PR & repository archive
 - **Merged:** [ggml-org/llama.cpp#33312](https://github.com/ggml-org/llama.cpp/pull/33312) (GGUF converter warning on per-channel FP8 dequantization)
@@ -215,4 +220,4 @@ Interactive index with 72 technologies linking every technical skill directly to
 
 </details>
 
-*Full-time software engineer building production Python, FastAPI, PostgreSQL, and Kubernetes services in Germany. [CV (EN)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
+*Full-time software engineer building production Python, FastAPI, PostgreSQL, and Kubernetes services in Germany. [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282) · [CV (EN)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
