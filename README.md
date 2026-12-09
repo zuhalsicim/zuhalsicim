@@ -34,7 +34,7 @@
   Isolated a floating-point failure mode in a climate stencil where float32 precision silently dropped most small state updates, and restored float64 accuracy with fixed-step iterative refinement in NVIDIA Warp Krylov solves.
 - **[cooling-surrogate](https://github.com/zuhalsicim/cooling-surrogate)** ([DOI](https://doi.org/10.5281/zenodo.24948715)) · **[dynamics-release-gate](https://github.com/zuhalsicim/dynamics-release-gate)** (v1.1.0) · **[inverse-uq-bench](https://github.com/zuhalsicim/inverse-uq-bench)**<br>
   Built a neural thermal surrogate with a physics gate that catches quantized models breaking conservation laws after standard error metrics pass, a symplectic vs RK4 energy-drift diagnostic and browser power-grid simulator, and a C++20 2D FEM, Zernike wavefront, and conformal uncertainty bench.
-- **[sciml-precision-audit](https://github.com/zuhalsicim/sciml-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952426)) · **[5-domain preprint](https://doi.org/10.5281/zenodo.24952062)**<br>
+- **[sciml-precision-audit](https://github.com/zuhalsicim/sciml-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952426)) · **[5-domain preprint](https://doi.org/10.5281/zenodo.24952062)** · **[SciML Precision Workbench](https://huggingface.co/spaces/ZuhalSicim/sciml-precision-workbench)**<br>
   PyTorch numerical invariant auditing, layer-group quantization attribution, and selective fp32 guards across five scientific ML domains.
 
 #### Formal-Grounding & Database Soundness
@@ -74,11 +74,14 @@
 
 #### Reusable Tools (PyPI, MCP Registry & GitHub Marketplace)
 
-**GitHub Marketplace Actions (4 live)**
+**GitHub Marketplace Actions (7 live)**
 - [SciML Precision Audit Gate](https://github.com/marketplace/actions/sciml-precision-audit-gate): Checks quantized scientific ML surrogates against physical invariants.
 - [SQL 3VL Rewrite Guard](https://github.com/marketplace/actions/sql-3vl-rewrite-guard): Guards SQL rewrites with Lean 4 three-valued logic proofs and schema checks.
 - [Float Underflow Audit Gate](https://github.com/marketplace/actions/float-underflow-audit-gate): Flags float32 rounding loss when small updates sit on a large background offset.
 - [Release Gate for Model Evals](https://github.com/marketplace/actions/release-gate-for-model-evals): Runs calibrated three-state release gates using exact paired sign tests.
+- [Physics Conservation Audit Gate](https://github.com/marketplace/actions/physics-conservation-audit-gate): Blocks quantized thermal surrogates that pass error thresholds while violating physical conservation laws.
+- [Protein Geometry Audit Gate](https://github.com/marketplace/actions/protein-geometry-audit-gate): Checks protein language model precision regimes against long-range contact maps and mutation rankings.
+- [Postgres RLS Migration Guard](https://github.com/marketplace/actions/postgres-rls-migration-guard): Audits PostgreSQL migration SQL to verify row-level security policies and tenant isolation.
 
 **PyPI Packages ([5 live](https://pypi.org/user/zuhalsicim/))**
 - [`sciml-precision-audit`](https://pypi.org/project/sciml-precision-audit/): Numerical invariant auditing, layer-group attribution, and selective fp32 guards.
@@ -89,7 +92,7 @@
 
 #### Interactive Labs & Writing
 
-- [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)
+- [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [SciML Precision Workbench](https://huggingface.co/spaces/ZuhalSicim/sciml-precision-workbench) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)
 - Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com) · [DEV.to](https://dev.to/zuhalsicim) · [Medium](https://medium.com/@sicimzuhal)
 
 </td>
