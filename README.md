@@ -39,15 +39,15 @@
 
 - **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733980)) · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
-- **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** ([DOI](https://doi.org/10.5281/zenodo.24952532)) · **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)**<br>
-  Machine-checked SQL optimizer and LLM rewrite rules in Lean 4 under Kleene three-valued logic, paired with a schema-grounded rewrite validator.
+- **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** ([DOI](https://doi.org/10.5281/zenodo.24952532)) · **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)** · **[dist-sciml-lab](https://github.com/zuhalsicim/dist-sciml-lab)**<br>
+  Machine-checked SQL rewrite rules in Lean 4 under Kleene three-valued logic with a schema-grounded validator, alongside 2-rank PyTorch DDP, 4-device JAX SPMD sharding, Dask, MLflow, a race-checked Go worker pool, and validated Terraform IaC.
 
 #### Computational Biology, Imaging & Security-by-Design
 
-- **[esm2-precision-audit](https://github.com/zuhalsicim/esm2-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952003)) · **[verified-bio-ledger](https://github.com/zuhalsicim/verified-bio-ledger)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
-  Audited Meta ESM-2 protein language models where mild perplexity drift hides contact-map collapse, paired Kani-verified Rust sequence checks with Z3 SMT partition proofs, and completed a B.Sc. thesis on clinical queries over MIMIC-IV.
-- **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** ([DOI](https://doi.org/10.5281/zenodo.24948713)) · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** ([DOI](https://doi.org/10.5281/zenodo.24948707)) · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)**<br>
-  Built a JAX wave-optics phase-mask solver, a sparse-angle 2D tomography lab with a measurement-consistency gate, and dual-layer PostgreSQL row-level security isolation with Keycloak JWKS rotation.
+- **[mol-equivariant-pipeline](https://github.com/zuhalsicim/mol-equivariant-pipeline)** · **[esm2-precision-audit](https://github.com/zuhalsicim/esm2-precision-audit)** ([DOI](https://doi.org/10.5281/zenodo.24952003)) · **[verified-bio-ledger](https://github.com/zuhalsicim/verified-bio-ledger)** · **[Text-2-SQL](https://github.com/zuhalsicim/Text-2-SQL)**<br>
+  72 RDKit 3D conformers with an E(3)-equivariant GNN and AnnData/Snakemake single-cell QC, Meta ESM-2 precision audit, Kani-verified Rust + Z3 SMT + Biopython/gRPC/Parquet/DuckDB pipeline, and a B.Sc. thesis on clinical queries over MIMIC-IV.
+- **[geo-med-vision](https://github.com/zuhalsicim/geo-med-vision)** · **[differentiable-optics](https://github.com/zuhalsicim/differentiable-optics)** ([DOI](https://doi.org/10.5281/zenodo.24948713)) · **[sparse-tomography-lab](https://github.com/zuhalsicim/sparse-tomography-lab)** ([DOI](https://doi.org/10.5281/zenodo.24948707)) · **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)**<br>
+  Bit-exact DICOM/NIfTI/SimpleITK 3D registration, OpenCV calibration, sparse LM bundle adjustment, and ICP; JAX wave-optics and sparse-angle tomography; dual-layer PostgreSQL row-level security isolation with Keycloak JWKS rotation.
 
 </td>
 <td valign="top" width="44%">
@@ -93,7 +93,7 @@
 
 ### Technical Stack & Proofs
 
-Interactive index linking every technical skill directly to merged PRs, Zenodo DOIs, live simulators, and production systems: **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
+Interactive index with 72 technologies linking every technical skill directly to merged PRs, Zenodo DOIs, live simulators, and production systems: **[zuhalsicimkaradavut.com/skills](https://zuhalsicimkaradavut.com/skills/)**
 
 <p>
   <b>Languages:</b><br>
@@ -125,6 +125,11 @@ Interactive index linking every technical skill directly to merged PRs, Zenodo D
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenCL" src="https://img.shields.io/badge/OpenCL-005A9C?style=flat&logo=opencl&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="xarray / NetCDF4 / Zarr / HDF5" src="https://img.shields.io/badge/xarray%20%2F%20NetCDF4%20%2F%20Zarr-0284C7?style=flat&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Biopython / FASTA" src="https://img.shields.io/badge/Biopython%20%2F%20FASTA-059669?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="RDKit / EGNN" src="https://img.shields.io/badge/RDKit%20%2F%20EGNN-059669?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Snakemake / AnnData" src="https://img.shields.io/badge/Snakemake%20%2F%20AnnData-16A34A?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="DICOM / NIfTI / SimpleITK" src="https://img.shields.io/badge/DICOM%20%2F%20NIfTI%20%2F%20ITK-0284C7?style=flat&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenCV / 3D Vision" src="https://img.shields.io/badge/OpenCV%20%2F%203D%20Vision-5C3EE8?style=flat&logo=opencv&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Dask / DDP" src="https://img.shields.io/badge/Dask%20%2F%20DDP-D97706?style=flat&logo=dask&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Signal Processing / FFT" src="https://img.shields.io/badge/Signal%20Processing%20%2F%20FFT-0284C7?style=flat&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="RL / GRPO" src="https://img.shields.io/badge/RL%20%2F%20GRPO-16A34A?style=flat&logoColor=white"></a>
@@ -160,6 +165,9 @@ Interactive index linking every technical skill directly to merged PRs, Zenodo D
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Helm" src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Temporal" src="https://img.shields.io/badge/Temporal-6366F1?style=flat&logo=temporal&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Airflow" src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white"></a>
+  <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="OpenTelemetry / Prometheus" src="https://img.shields.io/badge/OpenTelemetry%20%2F%20Prometheus-425CC7?style=flat&logo=opentelemetry&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Keycloak / OIDC" src="https://img.shields.io/badge/Keycloak%20%2F%20OIDC-B91C1C?style=flat&logo=keycloak&logoColor=white"></a>
   <a href="https://zuhalsicimkaradavut.com/skills/"><img alt="Static Analysis / AST" src="https://img.shields.io/badge/Static%20Analysis%20%2F%20AST-7C3AED?style=flat&logoColor=white"></a>
