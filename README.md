@@ -56,7 +56,7 @@
 </td>
 <td valign="top" width="44%">
 
-#### Upstream Open Source (8 Merged, 2 Approved, 39 Open)
+#### Upstream Open Source (9 Merged, 2 Approved, 40 Open)
 
 - [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906) *(merged)*<br>
   Fixed a long-standing `odeint` integrator crash when `t` is empty and `full_output=True`.
@@ -66,6 +66,8 @@
   Prevented Bessel power-series blowup in `jv_jax` and `jv_series_q` at large plasma ray-tracing arguments.
 - [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247) *(merged)*<br>
   Mapped Mercator true-scale latitude keyword arguments cleanly for Cartopy projections.
+- [instadeepai/e3j#14](https://github.com/instadeepai/e3j/pull/14) *(merged)*<br>
+  Added arbitrary batch-dimension support in spherical `Harmonics`/JVP and fixed `safe_norm`/`safe_abs` edge cases.
 - [inducer/pyopencl#947](https://github.com/inducer/pyopencl/pull/947) *(merged)*<br>
   Added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers to avoid substring collisions.
 - [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691) *(merged)*<br>
@@ -74,7 +76,7 @@
   Added FastMCP Keycloak OAuth environment loading with regression tests.
 - [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*<br>
   Hardened archive extraction against leaf-symlink overwrites and entry-order symlink escape chains.
-- *Active in review:* [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*, [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195), [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369), [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118), [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102), [instadeepai/e3j#14](https://github.com/instadeepai/e3j/pull/14), [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), and [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065).
+- *Active in review:* [scipy/scipy#27114](https://github.com/scipy/scipy/pull/27114), [rerun-io/rerun#13068](https://github.com/rerun-io/rerun/pull/13068), [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*, [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195), [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369), [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118), [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102), [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), and [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065).
 
 #### Reusable Tools (PyPI, MCP Registry & GitHub Marketplace)
 
@@ -191,15 +193,16 @@ Interactive index with 72 technologies linking every technical skill directly to
 </p>
 
 <details>
-<summary><b>Open upstream PRs in review (39 open, 2 approved) &amp; full repository archive</b></summary>
+<summary><b>Open upstream PRs in review (40 open, 2 approved) &amp; full repository archive</b></summary>
 
 #### Open upstream PRs
+- [scipy/scipy#27114](https://github.com/scipy/scipy/pull/27114): preserve double-precision convergence in `optimize.minimize(method='trust-constr')` near minima with nonzero objective values
+- [rerun-io/rerun#13068](https://github.com/rerun-io/rerun/pull/13068): avoid retaining already-superseded static chunks in Rust `ChunkStore`
 - [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1): invited PR fixing four runtime boundary invariants in `clawvm_runtime` (commit-time version/policy re-validation, pin/dirty-bit handling, and Phase-2 frontier selection)
 - [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195): prevent Rust `TopK` dynamic filter from dropping signed-zero float rows across batches
 - [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369): guard low-variance windows in `LocalNormalizedCrossCorrelationLoss` against float32 cancellation on offset CT backgrounds
 - [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118): keep Shkarofsky plasma dispersion functions and JAX gradients finite at `alpha_s = 0`
 - [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102): fix `ProtocolDeserializer` short reads on chunked streams and 0D ndarray deserialization
-- [instadeepai/e3j#14](https://github.com/instadeepai/e3j/pull/14): support arbitrary batch dimensions in `Harmonics`/JVP and fix `safe_norm`/`safe_abs`
 - [python/cpython#163371](https://github.com/python/cpython/pull/163371): prevent `OverflowError` on far-from-data inputs in `statistics.kde` `logistic` and `sigmoid` kernels and eliminate left-tail catastrophic cancellation in the `logistic` CDF
 - [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485), [#2504](https://github.com/NVIDIA/warp/pull/2504) & [#2527](https://github.com/NVIDIA/warp/pull/2527): CUDA graph-capturable fixed-step iterative refinement in `KrylovSolve`, direct `u`-suffixed `wp::uint32` literal codegen, and CUDA APIC capture recording for `Mesh.refit()` / `Mesh.points` / `Mesh.velocities`
 - [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265): fix `jax.scipy.special.sph_harm_y` cancellation and pole gradients
