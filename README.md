@@ -41,6 +41,8 @@
 
 - **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733979)) · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
+- **[prob-consistency-guard](https://github.com/zuhalsicim/prob-consistency-guard)**<br>
+  Paired a constructive Lean 4 proof kernel with a zero-unsafe 128-bit exact rational Rust propagator to verify modular probabilistic consistency and interval-uncertainty bounds without floating-point rounding drift.
 - **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** ([DOI](https://doi.org/10.5281/zenodo.24952532)) · **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)** · **[dist-sciml-lab](https://github.com/zuhalsicim/dist-sciml-lab)**<br>
   Machine-checked SQL rewrite rules in Lean 4 under Kleene three-valued logic with a schema-grounded validator, alongside 2-rank PyTorch DDP, 4-device JAX SPMD sharding, Dask, MLflow, a race-checked Go worker pool, and validated Terraform IaC.
 
@@ -54,7 +56,7 @@
 </td>
 <td valign="top" width="44%">
 
-#### Upstream Open Source (7 Merged, 2 Approved, 34 Open)
+#### Upstream Open Source (8 Merged, 2 Approved, 39 Open)
 
 - [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906) *(merged)*<br>
   Fixed a long-standing `odeint` integrator crash when `t` is empty and `full_output=True`.
@@ -62,6 +64,8 @@
   Fixed an RK4 stage-4 bug in `fluid.incompressible_rk4` to restore 4th-order temporal convergence.
 - [proximafusion/raytrax#110](https://github.com/proximafusion/raytrax/pull/110) *(merged)*<br>
   Prevented Bessel power-series blowup in `jv_jax` and `jv_series_q` at large plasma ray-tracing arguments.
+- [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247) *(merged)*<br>
+  Mapped Mercator true-scale latitude keyword arguments cleanly for Cartopy projections.
 - [inducer/pyopencl#947](https://github.com/inducer/pyopencl/pull/947) *(merged)*<br>
   Added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers to avoid substring collisions.
 - [solver-benchmark#691](https://github.com/open-energy-transition/solver-benchmark/pull/691) *(merged)*<br>
@@ -70,7 +74,7 @@
   Added FastMCP Keycloak OAuth environment loading with regression tests.
 - [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*<br>
   Hardened archive extraction against leaf-symlink overwrites and entry-order symlink escape chains.
-- *Active in review:* [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065), [instadeepai/winnow#318](https://github.com/instadeepai/winnow/pull/318), [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247), and [bmw-software-engineering/trlc#322](https://github.com/bmw-software-engineering/trlc/pull/322).
+- *Active in review:* [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*, [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195), [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369), [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118), [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102), [instadeepai/e3j#14](https://github.com/instadeepai/e3j/pull/14), [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), and [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065).
 
 #### Reusable Tools (PyPI, MCP Registry & GitHub Marketplace)
 
@@ -187,9 +191,15 @@ Interactive index with 72 technologies linking every technical skill directly to
 </p>
 
 <details>
-<summary><b>Open upstream PRs in review (34 open, 2 approved) &amp; full repository archive</b></summary>
+<summary><b>Open upstream PRs in review (39 open, 2 approved) &amp; full repository archive</b></summary>
 
 #### Open upstream PRs
+- [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1): invited PR fixing four runtime boundary invariants in `clawvm_runtime` (commit-time version/policy re-validation, pin/dirty-bit handling, and Phase-2 frontier selection)
+- [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195): prevent Rust `TopK` dynamic filter from dropping signed-zero float rows across batches
+- [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369): guard low-variance windows in `LocalNormalizedCrossCorrelationLoss` against float32 cancellation on offset CT backgrounds
+- [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118): keep Shkarofsky plasma dispersion functions and JAX gradients finite at `alpha_s = 0`
+- [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102): fix `ProtocolDeserializer` short reads on chunked streams and 0D ndarray deserialization
+- [instadeepai/e3j#14](https://github.com/instadeepai/e3j/pull/14): support arbitrary batch dimensions in `Harmonics`/JVP and fix `safe_norm`/`safe_abs`
 - [python/cpython#163371](https://github.com/python/cpython/pull/163371): prevent `OverflowError` on far-from-data inputs in `statistics.kde` `logistic` and `sigmoid` kernels and eliminate left-tail catastrophic cancellation in the `logistic` CDF
 - [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485), [#2504](https://github.com/NVIDIA/warp/pull/2504) & [#2527](https://github.com/NVIDIA/warp/pull/2527): CUDA graph-capturable fixed-step iterative refinement in `KrylovSolve`, direct `u`-suffixed `wp::uint32` literal codegen, and CUDA APIC capture recording for `Mesh.refit()` / `Mesh.points` / `Mesh.velocities`
 - [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265): fix `jax.scipy.special.sph_harm_y` cancellation and pole gradients
@@ -197,7 +207,6 @@ Interactive index with 72 technologies linking every technical skill directly to
 - [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753): run `InverseCancellation` in level 2 and 3 optimization loops and before `generate_unroll_3q` in `DefaultInitPassManager`
 - [tum-pbs/PhiFlow#222](https://github.com/tum-pbs/PhiFlow/pull/222) & [#223](https://github.com/tum-pbs/PhiFlow/pull/223): physical grid spacing `field.dx` in `diffuse.fourier`, and fixing order-6 implicit finite differences (`laplace` and `spatial_gradient`)
 - [tum-pbs/AeroTransformer#1](https://github.com/tum-pbs/AeroTransformer/pull/1): fix ADflow `min_totalRes` column index, `cal_loss` channel-axis slicing, and missing `folder` prefix in `surface_output=False` paths
-- [ecmwf/earthkit-data#1247](https://github.com/ecmwf/earthkit-data/pull/1247): map Mercator true-scale latitude kwargs for Cartopy projections
 - [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065): generalize `Differentiable*.div` and `div_const` in `Analysis/Calculus`
 - [instadeepai/winnow#318](https://github.com/instadeepai/winnow/pull/318): verify precursor m/z agreement after joining mzTab PSMs to spectra so regenerated or reordered MGF files cannot silently corrupt scores
 - [juannat7/tipbox#26](https://github.com/juannat7/tipbox/pull/26) & [kausable/CausalDynamics#7](https://github.com/kausable/CausalDynamics/pull/7): Ritchie 2023 3-bus power-grid rate-induced tipping model and `solve_random_systems` model-selection fix
