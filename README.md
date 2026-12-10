@@ -41,8 +41,10 @@
 
 - **[Scientia Finita](https://scientia-finita.github.io)** ([DOI](https://doi.org/10.5281/zenodo.24733979)) · **[GitHub org](https://github.com/Scientia-finita)**<br>
   Paired constructive Lean 4 proofs with a bit-parallel Rust engine and WebGPU renderer for a discrete dynamical system.
-- **[prob-consistency-guard](https://github.com/zuhalsicim/prob-consistency-guard)**<br>
-  Paired a constructive Lean 4 proof kernel with a zero-unsafe 128-bit exact rational Rust propagator to verify modular probabilistic consistency and interval-uncertainty bounds without floating-point rounding drift.
+- **[prob-consistency-guard](https://github.com/zuhalsicim/prob-consistency-guard)** · **[clawvm-lean4-audit](https://github.com/zuhalsicim/clawvm-lean4-audit)** ([mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1))<br>
+  Paired a constructive Lean 4 proof kernel with a zero-unsafe 128-bit exact rational Rust propagator to verify modular probabilistic consistency without floating-point drift, and formalized ClawVM's three-phase writeback and Phase-2 selector invariants in 10 constructive Lean 4 theorems alongside 2,400 differential trials.
+- **[when-tests-pass](https://github.com/zuhalsicim/when-tests-pass)** · **[Interactive WASM Mysteries](https://zuhalsicimkaradavut.com/when-tests-pass/)**<br>
+  Eight interactive deduction mysteries in safe Rust + WebAssembly from real scientific solvers, query engines, medical-imaging pipelines, and multi-tenant databases where CI stayed green while core invariants broke.
 - **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** ([DOI](https://doi.org/10.5281/zenodo.24952532)) · **[lean4-sql-rewrite-guard](https://github.com/zuhalsicim/lean4-sql-rewrite-guard)** · **[dist-sciml-lab](https://github.com/zuhalsicim/dist-sciml-lab)**<br>
   Machine-checked SQL rewrite rules in Lean 4 under Kleene three-valued logic with a schema-grounded validator, alongside 2-rank PyTorch DDP, 4-device JAX SPMD sharding, Dask, MLflow, a race-checked Go worker pool, and validated Terraform IaC.
 
