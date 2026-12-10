@@ -20,6 +20,8 @@
 
 ### Selected Flagship Projects
 
+- **[when-tests-pass](https://github.com/zuhalsicim/when-tests-pass)** · [Interactive WASM bench](https://zuhalsicimkaradavut.com/when-tests-pass/) · [HF Space](https://huggingface.co/spaces/ZuhalSicim/when-tests-pass)<br>
+  Eight interactive green-CI invariant mysteries and a safe Rust-to-WebAssembly counterexample prober covering RK4 order drops, float32 offset absorption, Arrow signed-zero TopK pruning, Kleene three-valued SQL rewrites, CT window cancellation, and PostgreSQL `FORCE ROW LEVEL SECURITY` (DOI [`10.5281/zenodo.25073926`](https://doi.org/10.5281/zenodo.25073926)).
 - **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · [WebGPU wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/)<br>
   2D lattice-Boltzmann fluid solver on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek cylinder benchmark, measuring how sub-cell grid discretization alters aerodynamic drag rankings.
 - **[mixed-precision-stencils](https://github.com/zuhalsicim/mixed-precision-stencils)** · [warp-mixed-precision](https://github.com/zuhalsicim/warp-mixed-precision)<br>
