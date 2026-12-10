@@ -56,7 +56,7 @@
 </td>
 <td valign="top" width="44%">
 
-#### Upstream Open Source (9 Merged, 2 Approved, 40 Open)
+#### Upstream Open Source (9 Merged, 2 Approved, 42 Open)
 
 - [scipy/scipy#26906](https://github.com/scipy/scipy/pull/26906) *(merged)*<br>
   Fixed a long-standing `odeint` integrator crash when `t` is empty and `full_output=True`.
@@ -76,7 +76,7 @@
   Added FastMCP Keycloak OAuth environment loading with regression tests.
 - [SonarSource/sonar-scanner-cargo#83](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*<br>
   Hardened archive extraction against leaf-symlink overwrites and entry-order symlink escape chains.
-- *Active in review:* [scipy/scipy#27114](https://github.com/scipy/scipy/pull/27114), [rerun-io/rerun#13068](https://github.com/rerun-io/rerun/pull/13068), [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*, [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195), [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369), [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118), [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102), [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), and [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065).
+- *Active in review:* [slint-ui/slint#15457](https://github.com/slint-ui/slint/pull/15457), [brightbandtech/ExtremeWeatherBench#448](https://github.com/brightbandtech/ExtremeWeatherBench/pull/448), [scipy/scipy#27114](https://github.com/scipy/scipy/pull/27114), [rerun-io/rerun#13068](https://github.com/rerun-io/rerun/pull/13068), [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*, [apache/datafusion#28195](https://github.com/apache/datafusion/pull/28195), [Project-MONAI/MONAI#9369](https://github.com/Project-MONAI/MONAI/pull/9369), [proximafusion/raytrax#118](https://github.com/proximafusion/raytrax/pull/118), [ismrmrd/ismrmrd-python#102](https://github.com/ismrmrd/ismrmrd-python/pull/102), [python/cpython#163371](https://github.com/python/cpython/pull/163371), [Qiskit/qiskit#17750](https://github.com/Qiskit/qiskit/pull/17750) & [#17753](https://github.com/Qiskit/qiskit/pull/17753), [jax-ml/jax#43265](https://github.com/jax-ml/jax/pull/43265), [NVIDIA/warp#2485](https://github.com/NVIDIA/warp/pull/2485)/[#2504](https://github.com/NVIDIA/warp/pull/2504)/[#2527](https://github.com/NVIDIA/warp/pull/2527), [patrick-kidger/diffrax#811](https://github.com/patrick-kidger/diffrax/pull/811), and [leanprover-community/mathlib4#47065](https://github.com/leanprover-community/mathlib4/pull/47065).
 
 #### Reusable Tools (PyPI, MCP Registry & GitHub Marketplace)
 
@@ -193,9 +193,11 @@ Interactive index with 72 technologies linking every technical skill directly to
 </p>
 
 <details>
-<summary><b>Open upstream PRs in review (40 open, 2 approved) &amp; full repository archive</b></summary>
+<summary><b>Open upstream PRs in review (42 open, 2 approved) &amp; full repository archive</b></summary>
 
 #### Open upstream PRs
+- [slint-ui/slint#15457](https://github.com/slint-ui/slint/pull/15457): remove unused embedded assets during Slint LLR optimization and remap surviving `EmbeddedResourcesIdx` references across Rust, C++, and interpreter resources
+- [brightbandtech/ExtremeWeatherBench#448](https://github.com/brightbandtech/ExtremeWeatherBench/pull/448): fix Bolton (1980) dewpoint temperature derivation from relative humidity in `CravenBrooksSignificantSevere` and prioritize `specific_humidity` over `relative_humidity`
 - [scipy/scipy#27114](https://github.com/scipy/scipy/pull/27114): preserve double-precision convergence in `optimize.minimize(method='trust-constr')` near minima with nonzero objective values
 - [rerun-io/rerun#13068](https://github.com/rerun-io/rerun/pull/13068): avoid retaining already-superseded static chunks in Rust `ChunkStore`
 - [mpi-dsg/clawvm#1](https://github.com/mpi-dsg/clawvm/pull/1): invited PR fixing four runtime boundary invariants in `clawvm_runtime` (commit-time version/policy re-validation, pin/dirty-bit handling, and Phase-2 frontier selection)
