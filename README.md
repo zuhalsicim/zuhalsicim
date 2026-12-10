@@ -98,7 +98,7 @@
 
 #### Interactive Labs & Writing
 
-- [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [SciML Precision Workbench](https://huggingface.co/spaces/ZuhalSicim/sciml-precision-workbench) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)
+- [When Tests Pass](https://zuhalsicimkaradavut.com/when-tests-pass/) · [Skills & Proof Atlas](https://zuhalsicimkaradavut.com/skills/) · [SciML Precision Workbench](https://huggingface.co/spaces/ZuhalSicim/sciml-precision-workbench) · [Tunnel-Taught WebGPU](https://zuhalsicimkaradavut.com/tunnel-taught/) · [Dynamics Release Gate (RK4)](https://zuhalsicimkaradavut.com/dynamics-release-gate/) · [Float32 Microscope](https://zuhalsicimkaradavut.com/float32/) · [SQL 3VL Sandbox](https://zuhalsicimkaradavut.com/sql-null/) · [Sparse Tomography Lab](https://huggingface.co/spaces/ZuhalSicim/sparse-tomography-lab)
 - Full write-ups and provenance links at [zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com) · [DEV.to](https://dev.to/zuhalsicim) · [Medium](https://medium.com/@sicimzuhal)
 
 </td>
