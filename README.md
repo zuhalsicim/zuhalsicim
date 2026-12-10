@@ -237,4 +237,4 @@ Interactive index with 72 technologies linking every technical skill directly to
 
 </details>
 
-*[Zuhal Karadavut](https://zuhalsicimkaradavut.com/): full-time software engineer building production Python, FastAPI, PostgreSQL, and Kubernetes services in Germany. [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282) · [CV (EN)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
+*[Zuhal Karadavut](https://zuhalsicimkaradavut.com/): full-time software engineer building production Python, FastAPI, PostgreSQL, and Kubernetes services in Germany. [Google Scholar](https://scholar.google.com/citations?user=pVUq4UUAAAAJ) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282) · [CV (EN)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf)*
