@@ -38,7 +38,8 @@
 
 ### Upstream Open Source
 
-**Merged Fixes (9)**
+**Merged Fixes (10)**
+- [`slint-ui/slint#15457`](https://github.com/slint-ui/slint/pull/15457): pruned unreferenced embedded resources in the Slint Rust LLR compiler and remapped surviving `EmbeddedResourcesIdx` indices across Rust, C++, and interpreter backends.
 - [`scipy/scipy#26906`](https://github.com/scipy/scipy/pull/26906): fixed an `integrate.odeint` crash on empty `t` with `full_output=True`.
 - [`tum-pbs/PhiFlow#219`](https://github.com/tum-pbs/PhiFlow/pull/219): used `rhs3` in stage 4 of `fluid.incompressible_rk4`, restoring 4th-order temporal convergence.
 - [`proximafusion/raytrax#110`](https://github.com/proximafusion/raytrax/pull/110): prevented Bessel power-series blowup in `jv_jax` and `jv_series_q` at large arguments.
