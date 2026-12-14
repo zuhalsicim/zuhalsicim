@@ -38,7 +38,8 @@
 
 ### Upstream Open Source
 
-**Merged Upstream Code Fixes (11)**
+**Merged Upstream Code Fixes (12)**
+- [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116): made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`unikraft/kraftkit#2993`](https://github.com/unikraft/kraftkit/pull/2993): formatted `float32` and `float64` Kconfig values without scientific exponents so unquoted v0.7 Kraftfile numbers are not silently dropped.
 - [`slint-ui/slint#15457`](https://github.com/slint-ui/slint/pull/15457): pruned unreferenced embedded resources in the Slint Rust LLR compiler and remapped surviving `EmbeddedResourcesIdx` indices across Rust, C++, and interpreter backends.
 - [`scipy/scipy#26906`](https://github.com/scipy/scipy/pull/26906): fixed an `integrate.odeint` crash on empty `t` with `full_output=True`.
@@ -52,7 +53,6 @@
 - [`ggml-org/llama.cpp#33312`](https://github.com/ggml-org/llama.cpp/pull/33312): warned when per-channel FP8 weights are dequantized during GGUF conversion.
 
 **Approved & Selected Deeper PRs in Review**
-- [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116) *(approved)*: made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
 - [`PrunaAI/pruna#805`](https://github.com/PrunaAI/pruna/pull/805) *(approved)*: skipped invalid `Llama.eval()` calls during `llama.cpp` model evaluation setup.
 - [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*: four runtime writeback and Phase-2 selector invariant fixes verified against Lean 4 differential trials.
