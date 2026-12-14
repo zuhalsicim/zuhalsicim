@@ -20,8 +20,8 @@
 
 ### Selected Flagship Projects
 
-- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · [Play the WebGPU wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/) · [HF Space](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught)<br>
-  2D lattice-Boltzmann fluid solver on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek cylinder benchmark, measuring how sub-cell grid discretization alters aerodynamic drag rankings.
+- **[tunnel-taught](https://github.com/zuhalsicim/tunnel-taught)** · [Play the WebGPU wind tunnel](https://zuhalsicimkaradavut.com/tunnel-taught/) · [HF Space](https://huggingface.co/spaces/ZuhalSicim/tunnel-taught) · [Kaggle Notebook](https://www.kaggle.com/code/zuhalsicim/tunnel-taught-42-ai-wind-tunnel-5-82-grpo)<br>
+  2D/3D lattice-Boltzmann fluid solver on NVIDIA Warp and WebGPU, validated against the Schaefer and Turek 2D and 3D-1Z cylinder benchmarks, used as a verifiable-reward wind tunnel to train a 1.7B model with GRPO and audit benchmark leakage (featured in Liquid AI's official [`Liquid4All/cookbook`](https://github.com/Liquid4All/cookbook/pull/162)).
   <a href="https://zuhalsicimkaradavut.com/tunnel-taught/"><img alt="One run in the browser tunnel: an outline is drawn around the cargo and the drag falls from about 1.5 to 1.119" src="https://raw.githubusercontent.com/zuhalsicim/tunnel-taught/main/docs/play.gif" width="480"></a>
 - **[when-tests-pass](https://github.com/zuhalsicim/when-tests-pass)** · [Interactive WASM bench](https://zuhalsicimkaradavut.com/when-tests-pass/) · [HF Space](https://huggingface.co/spaces/ZuhalSicim/when-tests-pass)<br>
   Eight interactive green-CI invariant mysteries and a safe Rust-to-WebAssembly counterexample prober covering RK4 order drops, float32 offset absorption, Arrow signed-zero TopK pruning, Kleene three-valued SQL rewrites, CT window cancellation, and PostgreSQL `FORCE ROW LEVEL SECURITY` (DOI [`10.5281/zenodo.25073926`](https://doi.org/10.5281/zenodo.25073926)).
@@ -38,7 +38,8 @@
 
 ### Upstream Open Source
 
-**Merged Fixes (10)**
+**Merged Upstream Code Fixes (11)**
+- [`unikraft/kraftkit#2993`](https://github.com/unikraft/kraftkit/pull/2993): formatted `float32` and `float64` Kconfig values without scientific exponents so unquoted v0.7 Kraftfile numbers are not silently dropped.
 - [`slint-ui/slint#15457`](https://github.com/slint-ui/slint/pull/15457): pruned unreferenced embedded resources in the Slint Rust LLR compiler and remapped surviving `EmbeddedResourcesIdx` indices across Rust, C++, and interpreter backends.
 - [`scipy/scipy#26906`](https://github.com/scipy/scipy/pull/26906): fixed an `integrate.odeint` crash on empty `t` with `full_output=True`.
 - [`tum-pbs/PhiFlow#219`](https://github.com/tum-pbs/PhiFlow/pull/219): used `rhs3` in stage 4 of `fluid.incompressible_rk4`, restoring 4th-order temporal convergence.
@@ -51,8 +52,11 @@
 - [`ggml-org/llama.cpp#33312`](https://github.com/ggml-org/llama.cpp/pull/33312): warned when per-channel FP8 weights are dequantized during GGUF conversion.
 
 **Approved & Selected Deeper PRs in Review**
+- [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116) *(approved)*: made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
+- [`PrunaAI/pruna#805`](https://github.com/PrunaAI/pruna/pull/805) *(approved)*: skipped invalid `Llama.eval()` calls during `llama.cpp` model evaluation setup.
 - [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*: four runtime writeback and Phase-2 selector invariant fixes verified against Lean 4 differential trials.
+- [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`NVIDIA/warp#2485`](https://github.com/NVIDIA/warp/pull/2485): CUDA graph-capturable fixed-step iterative refinement for `KrylovSolve`.
 - [`scipy/scipy#27114`](https://github.com/scipy/scipy/pull/27114): preserving double-precision convergence in `trust-constr` near minima with nonzero objectives.
 - [`rerun-io/rerun#13068`](https://github.com/rerun-io/rerun/pull/13068): fixing permanent retention of superseded static chunks in Rust `ChunkStore`.
@@ -61,7 +65,7 @@
 
 ### Engineering Notes & Known Limits
 
-- **Production debugging ([full postmortem](https://zuhalsicimkaradavut.com/notes/production-postmortems/)):** Full-time I build async Python, FastAPI, and PostgreSQL services deployed on Docker and Red Hat OpenShift. Two trade-offs I care about most in production are diagnosing root causes directly from live pod logs and metrics rather than bumping memory limits on OOMs, and placing fast deterministic verification checks on the critical path of scanned-document OCR pipelines so silent extraction regressions fail early.
+- **Production debugging ([full postmortem](https://zuhalsicimkaradavut.com/notes/production-postmortems/)):** Full-time I build async Python, FastAPI, and PostgreSQL services deployed on Docker and Red Hat OpenShift. Two trade-offs I care about most in production are diagnosing memory leaks directly from live pod logs and metrics instead of bumping pod limits on OOMs, and placing fast deterministic verification checks on the critical path of scanned-document OCR pipelines so silent extraction regressions fail early.
 - **Dead ends & rejected fixes ([full postmortem](https://zuhalsicimkaradavut.com/notes/dead-ends-and-rejected-fixes/)):** Why I held a PyPSA rolling-horizon PR (`PyPSA/PyPSA#2073`) after two counterexamples, caught a zero-row SQLite database during clinical Text-to-SQL re-scoring, and documented hard ceilings in `how-many-questions` (clustered Spider schemas) and `resumable-eval` (Temporal history cap and illustrative pricing).
 - **Honest scope and limits:** Individual project READMEs record where assumptions break down: for example, `geo-med-vision` evaluates against synthetic CT phantoms (exact `int16` DICOM/NIfTI round-trip checks and `0.21 deg` registration error), and `inverse-uq-bench` verifies C++20 FEM against SciPy within `1e-11` numerical tolerance.
 - **Note on DOIs:** Zenodo DOIs linked in individual repositories are **self-archived code and technical-note snapshots**, not peer-reviewed academic publications.
