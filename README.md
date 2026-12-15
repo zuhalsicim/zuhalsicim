@@ -38,7 +38,8 @@
 
 ### Upstream Open Source
 
-**Merged Upstream Code Fixes (12)**
+**Merged Upstream Code Fixes (14)**
+- [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116): made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`unikraft/kraftkit#2993`](https://github.com/unikraft/kraftkit/pull/2993): formatted `float32` and `float64` Kconfig values without scientific exponents so unquoted v0.7 Kraftfile numbers are not silently dropped.
 - [`slint-ui/slint#15457`](https://github.com/slint-ui/slint/pull/15457): pruned unreferenced embedded resources in the Slint Rust LLR compiler and remapped surviving `EmbeddedResourcesIdx` indices across Rust, C++, and interpreter backends.
@@ -50,13 +51,14 @@
 - [`inducer/pyopencl#947`](https://github.com/inducer/pyopencl/pull/947): added exact token-matched `Platform.has_extension` and `Device.has_extension` helpers.
 - [`open-energy-transition/solver-benchmark#691`](https://github.com/open-energy-transition/solver-benchmark/pull/691): excluded legacy reference rows from solver variability checks.
 - [`ClickHouse/mcp-clickhouse#275`](https://github.com/ClickHouse/mcp-clickhouse/pull/275): added Keycloak OAuth environment configuration in ClickHouse's Python MCP server.
+- [`ggml-org/llama.cpp#33624`](https://github.com/ggml-org/llama.cpp/pull/33624): fixed circular `GGML_OP_PAD` `wrap_around` coordinate wrapping when padding exceeds tensor dimensions across CPU, CUDA, Metal, Vulkan, and WebGPU shaders.
 - [`ggml-org/llama.cpp#33312`](https://github.com/ggml-org/llama.cpp/pull/33312): warned when per-channel FP8 weights are dequantized during GGUF conversion.
 
 **Approved & Selected Deeper PRs in Review**
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
-- [`PrunaAI/pruna#805`](https://github.com/PrunaAI/pruna/pull/805) *(approved)*: skipped invalid `Llama.eval()` calls during `llama.cpp` model evaluation setup.
+- [`PrunaAI/pruna#805`](https://github.com/PrunaAI/pruna/pull/805) & [`#807`](https://github.com/PrunaAI/pruna/pull/807) *(approved)*: skipped invalid `Llama.eval()` calls during `llama.cpp` evaluation setup and reset diffuser RNG state before each evaluation pass.
 - [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*: four runtime writeback and Phase-2 selector invariant fixes verified against Lean 4 differential trials.
-- [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
+- [`Qiskit/qiskit#17750`](https://github.com/Qiskit/qiskit/pull/17750): running `InverseCancellation` inside level 2 and 3 optimization loops so newly adjacent multi-qubit inverse pairs cancel.
 - [`NVIDIA/warp#2485`](https://github.com/NVIDIA/warp/pull/2485): CUDA graph-capturable fixed-step iterative refinement for `KrylovSolve`.
 - [`scipy/scipy#27114`](https://github.com/scipy/scipy/pull/27114): preserving double-precision convergence in `trust-constr` near minima with nonzero objectives.
 - [`apache/datafusion#28195`](https://github.com/apache/datafusion/pull/28195): preventing Rust `TopK` dynamic filters from dropping signed-zero float rows across batches.
@@ -72,6 +74,6 @@
 ### Stack
 
 - **Daily production:** Python, FastAPI, PostgreSQL (including Row-Level Security), Linux, Docker, Kubernetes / Red Hat OpenShift, GitHub Actions.
-- **Independent & upstream-verified:** Rust, Lean 4, SciPy, JAX, PyTorch, NVIDIA Warp, WebGPU, PyOpenCL, C++20.
+- **Independent & upstream-verified:** Rust, Lean 4, SciPy, Qiskit, JAX, PyTorch, NVIDIA Warp, WebGPU, PyOpenCL, C++20.
 
 *[zuhalsicimkaradavut.com](https://zuhalsicimkaradavut.com/) · [CV (EN)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_CV.pdf) · [Lebenslauf (DE)](https://zuhalsicimkaradavut.com/Zuhal_Karadavut_Lebenslauf.pdf) · [ORCID 0009-0008-0228-3282](https://orcid.org/0009-0008-0228-3282)*
