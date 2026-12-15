@@ -59,7 +59,6 @@
 - [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`NVIDIA/warp#2485`](https://github.com/NVIDIA/warp/pull/2485): CUDA graph-capturable fixed-step iterative refinement for `KrylovSolve`.
 - [`scipy/scipy#27114`](https://github.com/scipy/scipy/pull/27114): preserving double-precision convergence in `trust-constr` near minima with nonzero objectives.
-- [`rerun-io/rerun#13068`](https://github.com/rerun-io/rerun/pull/13068): fixing permanent retention of superseded static chunks in Rust `ChunkStore`.
 - [`apache/datafusion#28195`](https://github.com/apache/datafusion/pull/28195): preventing Rust `TopK` dynamic filters from dropping signed-zero float rows across batches.
 - [`Project-MONAI/MONAI#9369`](https://github.com/Project-MONAI/MONAI/pull/9369): guarding low-variance CT/MRI windows in `LocalNormalizedCrossCorrelationLoss` against float32 cancellation.
 
