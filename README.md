@@ -39,7 +39,7 @@
 ### Upstream Open Source
 
 **Merged Upstream Code Fixes (15)**
-- [`prefix-dev/parselmouth#105`](https://github.com/prefix-dev/parselmouth/pull/105): normalized PEP 503 package name lookup in `prefix.dev`'s Conda-to-PyPI mapper.
+- [`prefix-dev/parselmouth#105`](https://github.com/prefix-dev/parselmouth/pull/105): matched free-threaded (`cp314t`/`cp315t`) and Python 3.15 Windows `site-packages` layouts in `prefix.dev`'s Conda-to-PyPI mapper so those builds do not receive null PyPI mappings.
 - [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116): made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`unikraft/kraftkit#2993`](https://github.com/unikraft/kraftkit/pull/2993): formatted `float32` and `float64` Kconfig values without scientific exponents so unquoted v0.7 Kraftfile numbers are not silently dropped.
@@ -59,6 +59,11 @@
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
 - [`PrunaAI/pruna#805`](https://github.com/PrunaAI/pruna/pull/805) & [`#807`](https://github.com/PrunaAI/pruna/pull/807) *(approved)*: skipped invalid `Llama.eval()` calls during `llama.cpp` evaluation setup and reset diffuser RNG state before each evaluation pass.
 - [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*: four runtime writeback and Phase-2 selector invariant fixes verified against Lean 4 differential trials.
+- [`grafana/o11y-bench#84`](https://github.com/grafana/o11y-bench/pull/84): retrying incomplete or mismatched `criterion_id` responses in batched LLM-judge grading across multi-criterion observability tasks.
+- [`oxidecomputer/steno#505`](https://github.com/oxidecomputer/steno/pull/505): adding `SecClient::saga_inject_hook` for deterministic async node interleaving in Oxide's Rust distributed saga coordinator.
+- [`pereq-dev/hax#2425`](https://github.com/pereq-dev/hax/pull/2425): generalizing `forLoopWithInvariant_spec` across all 12 Rust integer scalar types in Lean 4 with zero `sorry`.
+- [`celabshq/libcrux#1716`](https://github.com/celabshq/libcrux/pull/1716): adding a constant-time `IsAllZero` trait for integer and secret slices in `libcrux-secrets`.
+- [`jwohlwend/boltz#758`](https://github.com/jwohlwend/boltz/pull/758): validating constraint residue indices and atom names in `token_spec_to_ids` for the Boltz biomolecular model.
 - [`Qiskit/qiskit#17750`](https://github.com/Qiskit/qiskit/pull/17750): running `InverseCancellation` inside level 2 and 3 optimization loops so newly adjacent multi-qubit inverse pairs cancel.
 - [`NVIDIA/warp#2485`](https://github.com/NVIDIA/warp/pull/2485): CUDA graph-capturable fixed-step iterative refinement for `KrylovSolve`.
 - [`scipy/scipy#27114`](https://github.com/scipy/scipy/pull/27114): preserving double-precision convergence in `trust-constr` near minima with nonzero objectives.
