@@ -38,7 +38,8 @@
 
 ### Upstream Open Source
 
-**Merged Upstream Code Fixes (14)**
+**Merged Upstream Code Fixes (15)**
+- [`prefix-dev/parselmouth#105`](https://github.com/prefix-dev/parselmouth/pull/105): normalized PEP 503 package name lookup in `prefix.dev`'s Conda-to-PyPI mapper.
 - [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116): made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`unikraft/kraftkit#2993`](https://github.com/unikraft/kraftkit/pull/2993): formatted `float32` and `float64` Kconfig values without scientific exponents so unquoted v0.7 Kraftfile numbers are not silently dropped.
