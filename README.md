@@ -32,7 +32,19 @@
 - **[Scientia Finita](https://github.com/Scientia-finita)** · [proofs](https://github.com/Scientia-finita/proofs)<br>
   55 constructive Lean 4 proofs (zero `sorry`, zero `Classical.choice`) paired with a bit-parallel Rust Rule 30 engine and WebGPU renderer.
 - **[prob-consistency-guard](https://github.com/zuhalsicim/prob-consistency-guard)** · [clawvm-lean4-audit](https://github.com/zuhalsicim/clawvm-lean4-audit)<br>
-  71 constructive Lean 4 theorems paired with a `#![forbid(unsafe_code)]` 128-bit exact rational Rust propagator, plus formal verification of `mpi-dsg/clawvm` writeback and selector invariants.
+  71 constructive Lean 4 theorems paired with a zero-unsafe 128-bit exact rational Rust propagator, plus formal verification of `mpi-dsg/clawvm` writeback and selector invariants.
+- **[libcrux-lean4-verify](https://github.com/zuhalsicim/libcrux-lean4-verify)**<br>
+  75 constructive Lean 4.36.0 theorems (zero `sorry`, zero `Classical.choice`) verifying `libcrux-ml-kem` modular arithmetic bounds and `libcrux-secrets` primitives alongside a zero-unsafe exhaustive Rust oracle.
+- **[gpu-suballoc-lean4](https://github.com/zuhalsicim/gpu-suballoc-lean4)**<br>
+  57 constructive Lean 4.36.0 theorems and 16,000 zero-unsafe Rust stress operations verifying GPU sub-allocator alignment, Vulkan `bufferImageGranularity` separation, VRAM non-overlap, and free-list coalescing.
+- **[l4virtio-ring-lean4](https://github.com/zuhalsicim/l4virtio-ring-lean4)**<br>
+  32 constructive Lean 4.36.0 theorems and 6,000 adversarial zero-unsafe Rust trials verifying L4Re `l4virtio` split-virtqueue ring math, DMA containment, TOCTOU snapshotting, and cross-port non-interference.
+- **[beamng-jbeam-stability-verifier](https://github.com/zuhalsicim/beamng-jbeam-stability-verifier)**<br>
+  24 explicit 2000 Hz Verlet, Gershgorin, and 3D modal JBeam structural stability and sim-racing force-feedback telemetry verification checks.
+- **[monty-diff-fuzz](https://github.com/zuhalsicim/monty-diff-fuzz)**<br>
+  Deterministic differential fuzzer and delta minimizer comparing `pydantic-monty` against CPython across 2,000 seeds, surfacing 5 semantic divergences.
+- **[boltz-invariants-gate](https://github.com/zuhalsicim/boltz-invariants-gate)**<br>
+  5 deterministic Python and NumPy verification gates for Boltz-2 YAML constraints, paired MSA uniqueness, C-alpha L/D and sp3 chirality, template axis normalization, and batch seed reproducibility.
 - **[tenant-guard](https://github.com/zuhalsicim/tenant-guard)** · [release-gate](https://github.com/zuhalsicim/release-gate)<br>
   PostgreSQL Row-Level Security multi-tenant isolation with Keycloak OIDC and an adversarial cross-tenant test suite, plus a strictly typed (`mypy --strict`) paired statistical release gate for model evaluations.
 
