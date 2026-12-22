@@ -62,16 +62,16 @@
 - [`ClickHouse/mcp-clickhouse#275`](https://github.com/ClickHouse/mcp-clickhouse/pull/275): added Keycloak OAuth environment configuration in ClickHouse's Python MCP server.
 - [`unikraft/kraftkit#2993`](https://github.com/unikraft/kraftkit/pull/2993): formatted `float32` and `float64` Kconfig values without scientific exponents so unquoted v0.7 Kraftfile numbers are not silently dropped.
 - [`open-energy-transition/solver-benchmark#691`](https://github.com/open-energy-transition/solver-benchmark/pull/691): excluded legacy reference rows from solver variability checks.
+- [`PrunaAI/pruna#807`](https://github.com/PrunaAI/pruna/pull/807): reset the diffusers generator before each evaluation pass, so repeated passes draw from the same seed.
+- [`pasteurlabs/tesseract-jax#334`](https://github.com/pasteurlabs/tesseract-jax/pull/334): omitted symbolic `ad.Zero` tangents from forward-mode `jacobian_vector_product` and VJP-transpose binds.
 
 **Approved & Selected Deeper PRs in Review**
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
-- [`PrunaAI/pruna#807`](https://github.com/PrunaAI/pruna/pull/807) *(approved)*: resetting diffuser RNG state before each evaluation pass so sequential benchmarks remain reproducible.
 - [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*: four runtime writeback and Phase-2 selector invariant fixes verified against Lean 4 differential trials.
 - [`oxidecomputer/steno#505`](https://github.com/oxidecomputer/steno/pull/505): adding `SecClient::saga_inject_hook` for deterministic async node interleaving in Oxide's Rust distributed saga coordinator.
 - [`pereq-dev/hax#2425`](https://github.com/pereq-dev/hax/pull/2425): generalizing `forLoopWithInvariant_spec` across all 12 Rust integer scalar types in Lean 4 with zero `sorry`.
 - [`celabshq/libcrux#1716`](https://github.com/celabshq/libcrux/pull/1716): adding a constant-time `IsAllZero` trait for integer and secret slices in `libcrux-secrets`.
 - [`cyberus-technology/usbvfiod#381`](https://github.com/cyberus-technology/usbvfiod/pull/381): validating full request ranges in `RegisterSet` to prevent out-of-bounds, straddling, and `u64`-wrapping MMIO and PCI configuration-space panics.
-- [`pasteurlabs/tesseract-jax#334`](https://github.com/pasteurlabs/tesseract-jax/pull/334): pruning symbolic `ad.Zero` tangents from forward-mode `jacobian_vector_product` and VJP-transpose binds.
 - [`pasqal-io/emulators#298`](https://github.com/pasqal-io/emulators/pull/298): returning `emu-sv` `Fidelity` and `Energy` observables on CPU across pure-state and Lindblad quantum simulation runs.
 - [`rerun-io/rerun#13091`](https://github.com/rerun-io/rerun/pull/13091): restoring non-MSAA `fs_main_discard` cutouts for points, depth clouds, and lines in `re_renderer` without regressing Apple M5 TBDR 4x MSAA pipelines.
 - [`jwohlwend/boltz#758`](https://github.com/jwohlwend/boltz/pull/758): validating constraint residue indices and atom names in `token_spec_to_ids` for the Boltz biomolecular model.
