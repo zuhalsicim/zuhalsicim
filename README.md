@@ -48,7 +48,9 @@
 
 ### Upstream Open Source
 
-**Selected Merged Upstream Code Fixes**
+**Selected Merged Upstream Pull Requests**
+- [`ggml-org/llama.cpp#33624`](https://github.com/ggml-org/llama.cpp/pull/33624): corrected index wrapping in circular `GGML_OP_PAD` when the padding is larger than the tensor, across the CPU, CUDA, Metal, Vulkan, and WebGPU backends; CPU and CUDA used to read out of bounds.
+- [`ggml-org/llama.cpp#33312`](https://github.com/ggml-org/llama.cpp/pull/33312): made the GGUF converter warn when it dequantizes per-channel FP8 weights, which used to happen silently.
 - [`scipy/scipy#26906`](https://github.com/scipy/scipy/pull/26906): fixed an `integrate.odeint` crash on empty `t` arrays when `full_output=True`.
 - [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`tum-pbs/PhiFlow#219`](https://github.com/tum-pbs/PhiFlow/pull/219): used `rhs3` in stage 4 of `fluid.incompressible_rk4`, restoring 4th-order temporal convergence.
@@ -64,6 +66,10 @@
 - [`open-energy-transition/solver-benchmark#691`](https://github.com/open-energy-transition/solver-benchmark/pull/691): excluded legacy reference rows from solver variability checks.
 - [`PrunaAI/pruna#807`](https://github.com/PrunaAI/pruna/pull/807): reset the diffusers generator before each evaluation pass, so repeated passes draw from the same seed.
 - [`pasteurlabs/tesseract-jax#334`](https://github.com/pasteurlabs/tesseract-jax/pull/334): omitted symbolic `ad.Zero` tangents from forward-mode `jacobian_vector_product` and VJP-transpose binds.
+- [`pyro-ppl/numpyro#2511`](https://github.com/pyro-ppl/numpyro/pull/2511): kept the gradients of `safe_normalize` finite at zero vectors and stopped `float32` underflow for very small ones.
+- [`juannat7/tipbox#26`](https://github.com/juannat7/tipbox/pull/26): added the 3-bus power-grid model of rate-induced tipping from Ritchie et al. (2023), with tests.
+- [`unitaryfoundation/synthesis-challenge#100`](https://github.com/unitaryfoundation/synthesis-challenge/pull/100): stopped the pull request diagnosis from crashing above 30 comments and an older, slower run from overwriting a newer comment.
+- [`Beneficial-AI-Foundation/ai-formalization-news#45`](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/45): resumed fetching at the first skipped source after a timeout, so one slow source no longer starves the ones after it.
 
 **Approved & Selected Deeper PRs in Review**
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
