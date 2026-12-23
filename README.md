@@ -54,6 +54,8 @@
 - [`scipy/scipy#26906`](https://github.com/scipy/scipy/pull/26906): fixed an `integrate.odeint` crash on empty `t` arrays when `full_output=True`.
 - [`Qiskit/qiskit#17753`](https://github.com/Qiskit/qiskit/pull/17753): ran `InverseCancellation` before 3-qubit gate unrolling across both the Python `DefaultInitPassManager` and Rust `init_stage` transpiler pipelines.
 - [`tum-pbs/PhiFlow#219`](https://github.com/tum-pbs/PhiFlow/pull/219): used `rhs3` in stage 4 of `fluid.incompressible_rk4`, restoring 4th-order temporal convergence.
+- [`tum-pbs/PhiFlow#222`](https://github.com/tum-pbs/PhiFlow/pull/222): scaled the frequencies of `diffuse.fourier` by the grid spacing, so the diffusion is right on grids of any cell size.
+- [`tum-pbs/PhiFlow#223`](https://github.com/tum-pbs/PhiFlow/pull/223): repaired the implicit finite differences, whose sixth-order `laplace` and `spatial_gradient` still passed an argument that no longer exists.
 - [`proximafusion/raytrax#110`](https://github.com/proximafusion/raytrax/pull/110): prevented Bessel power-series blowup in `jv_jax` and `jv_series_q` at large arguments in JAX.
 - [`proximafusion/vmecpp#1116`](https://github.com/proximafusion/vmecpp/pull/1116): made `simsopt` an optional runtime dependency in Proxima Fusion's C++/Python stellarator MHD equilibrium solver.
 - [`slint-ui/slint#15457`](https://github.com/slint-ui/slint/pull/15457): pruned unreferenced embedded resources in the Slint Rust LLR compiler and remapped surviving `EmbeddedResourcesIdx` indices across Rust, C++, and interpreter backends.
@@ -70,12 +72,12 @@
 - [`juannat7/tipbox#26`](https://github.com/juannat7/tipbox/pull/26): added the 3-bus power-grid model of rate-induced tipping from Ritchie et al. (2023), with tests.
 - [`unitaryfoundation/synthesis-challenge#100`](https://github.com/unitaryfoundation/synthesis-challenge/pull/100): stopped the pull request diagnosis from crashing above 30 comments and an older, slower run from overwriting a newer comment.
 - [`Beneficial-AI-Foundation/ai-formalization-news#45`](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/45): resumed fetching at the first skipped source after a timeout, so one slow source no longer starves the ones after it.
+- [`pereq-dev/hax#2425`](https://github.com/pereq-dev/hax/pull/2425): generalized `forLoopWithInvariant_spec` across all 12 Rust integer scalar types in Lean 4 with zero `sorry`.
 
 **Approved & Selected Deeper PRs in Review**
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
 - [`mpi-dsg/clawvm#1`](https://github.com/mpi-dsg/clawvm/pull/1) *(invited)*: four runtime writeback and Phase-2 selector invariant fixes verified against Lean 4 differential trials.
 - [`oxidecomputer/steno#505`](https://github.com/oxidecomputer/steno/pull/505): adding `SecClient::saga_inject_hook` for deterministic async node interleaving in Oxide's Rust distributed saga coordinator.
-- [`pereq-dev/hax#2425`](https://github.com/pereq-dev/hax/pull/2425): generalizing `forLoopWithInvariant_spec` across all 12 Rust integer scalar types in Lean 4 with zero `sorry`.
 - [`celabshq/libcrux#1716`](https://github.com/celabshq/libcrux/pull/1716): adding a constant-time `IsAllZero` trait for integer and secret slices in `libcrux-secrets`.
 - [`cyberus-technology/usbvfiod#381`](https://github.com/cyberus-technology/usbvfiod/pull/381): validating full request ranges in `RegisterSet` to prevent out-of-bounds, straddling, and `u64`-wrapping MMIO and PCI configuration-space panics.
 - [`pasqal-io/emulators#298`](https://github.com/pasqal-io/emulators/pull/298): returning `emu-sv` `Fidelity` and `Energy` observables on CPU across pure-state and Lindblad quantum simulation runs.
