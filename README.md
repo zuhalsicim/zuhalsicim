@@ -83,7 +83,6 @@
 - [`pasqal-io/emulators#298`](https://github.com/pasqal-io/emulators/pull/298): returning `emu-sv` `Fidelity` and `Energy` observables on CPU across pure-state and Lindblad quantum simulation runs.
 - [`rerun-io/rerun#13091`](https://github.com/rerun-io/rerun/pull/13091): restoring non-MSAA `fs_main_discard` cutouts for points, depth clouds, and lines in `re_renderer` without regressing Apple M5 TBDR 4x MSAA pipelines.
 - [`jwohlwend/boltz#758`](https://github.com/jwohlwend/boltz/pull/758): validating constraint residue indices and atom names in `token_spec_to_ids` for the Boltz biomolecular model.
-- [`Qiskit/qiskit#17750`](https://github.com/Qiskit/qiskit/pull/17750): running `InverseCancellation` inside level 2 and 3 optimization loops so newly adjacent multi-qubit inverse pairs cancel.
 - [`NVIDIA/warp#2485`](https://github.com/NVIDIA/warp/pull/2485): CUDA graph-capturable fixed-step iterative refinement for `KrylovSolve`.
 - [`scipy/scipy#27114`](https://github.com/scipy/scipy/pull/27114): preserving double-precision convergence in `trust-constr` near minima with nonzero objectives.
 - [`apache/datafusion#28195`](https://github.com/apache/datafusion/pull/28195): preventing Rust `TopK` dynamic filters from dropping signed-zero float rows across batches.
