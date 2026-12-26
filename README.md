@@ -73,6 +73,7 @@
 - [`unitaryfoundation/synthesis-challenge#100`](https://github.com/unitaryfoundation/synthesis-challenge/pull/100): stopped the pull request diagnosis from crashing above 30 comments and an older, slower run from overwriting a newer comment.
 - [`Beneficial-AI-Foundation/ai-formalization-news#45`](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/45): resumed fetching at the first skipped source after a timeout, so one slow source no longer starves the ones after it.
 - [`pereq-dev/hax#2425`](https://github.com/pereq-dev/hax/pull/2425): generalized `forLoopWithInvariant_spec` across all 12 Rust integer scalar types in Lean 4 with zero `sorry`.
+- [`cvc5/cvc5#13471`](https://github.com/cvc5/cvc5/pull/13471): ended SMT-LIB comments at a carriage return in the lexer, so CR-only files no longer swallow the next command.
 
 **Approved & Selected Deeper PRs in Review**
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
