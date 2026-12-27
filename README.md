@@ -43,7 +43,7 @@
   Neural thermal surrogate paired with a finite-volume conservation gate catching reduced-precision models that break energy balance after aggregate error metrics pass (DOI [`10.5281/zenodo.24948715`](https://doi.org/10.5281/zenodo.24948715)), dynamical rollout regression checks, and physics-gated MCP simulation tools (`0` untrusted surrogate answers across `694` adversarial calls).
 - **[Scientia Finita](https://github.com/Scientia-finita)** · [proofs](https://github.com/Scientia-finita/proofs)<br>
   55 constructive Lean 4 proofs (zero `sorry`, zero `Classical.choice`) paired with a bit-parallel safe Rust Rule 30 engine and WebGPU packed-bitplane renderer (DOI [`10.5281/zenodo.24733979`](https://doi.org/10.5281/zenodo.24733979)).
-- **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** · [tenant-guard](https://github.com/zuhalsicim/tenant-guard) · [how-many-questions](https://github.com/zuhalsicim/how-many-questions)<br>
+- **[sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)** · [Interactive 3VL lab](https://zuhalsicimkaradavut.com/sql-rewrite-scorecard/) · [NullWitness](https://github.com/zuhalsicim/nullwitness) · [ProofGate Desk](https://github.com/zuhalsicim/proofgate-desk) · [tenant-guard](https://github.com/zuhalsicim/tenant-guard) · [how-many-questions](https://github.com/zuhalsicim/how-many-questions)<br>
   Formal SQL three-valued logic verification against SQLite and DuckDB (DOI [`10.5281/zenodo.24952532`](https://doi.org/10.5281/zenodo.24952532)), PostgreSQL Row-Level Security multi-tenant isolation with Keycloak OIDC and a 252-case adversarial leakage harness, and exact paired trinomial sign-test sample-size planning (DOI [`10.5281/zenodo.24711636`](https://doi.org/10.5281/zenodo.24711636)).
 
 ### Upstream Open Source
@@ -74,6 +74,7 @@
 - [`Beneficial-AI-Foundation/ai-formalization-news#45`](https://github.com/Beneficial-AI-Foundation/ai-formalization-news/pull/45): resumed fetching at the first skipped source after a timeout, so one slow source no longer starves the ones after it.
 - [`pereq-dev/hax#2425`](https://github.com/pereq-dev/hax/pull/2425): generalized `forLoopWithInvariant_spec` across all 12 Rust integer scalar types in Lean 4 with zero `sorry`.
 - [`cvc5/cvc5#13471`](https://github.com/cvc5/cvc5/pull/13471): ended SMT-LIB comments at a carriage return in the lexer, so CR-only files no longer swallow the next command.
+- [`cognizant-ai-labs/agentic-web#432`](https://github.com/cognizant-ai-labs/agentic-web/pull/432): added clean conformance and protocol fixes in the Open Agentic Web reference repository.
 
 **Approved & Selected Deeper PRs in Review**
 - [`SonarSource/sonar-scanner-cargo#83`](https://github.com/SonarSource/sonar-scanner-cargo/pull/83) *(approved)*: archive symlink escape hardening in Rust.
